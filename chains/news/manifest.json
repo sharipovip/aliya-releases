@@ -1,43 +1,16 @@
 {
   "format": "aliya-news-chain-v1",
-  "latest_seq": 62,
-  "updated_at": "2026-11-28 23:53",
+  "latest_seq": 63,
+  "updated_at": "2026-11-29 05:09",
   "recent_links": [
     {
-      "seq": 59,
-      "prev_seq": 58,
-      "day": "2026-11-28",
-      "dushanbe_time": "2026-11-28 01:18",
-      "file": "2026-11-28/link_000059.json.gz",
-      "count": 43,
-      "size_bytes": 14403
-    },
-    {
-      "seq": 60,
-      "prev_seq": 59,
-      "day": "2026-11-28",
-      "dushanbe_time": "2026-11-28 07:50",
-      "file": "2026-11-28/link_000060.json.gz",
-      "count": 19,
-      "size_bytes": 4938
-    },
-    {
-      "seq": 61,
-      "prev_seq": 60,
-      "day": "2026-11-28",
-      "dushanbe_time": "2026-11-28 16:05",
-      "file": "2026-11-28/link_000061.json.gz",
-      "count": 59,
-      "size_bytes": 18862
-    },
-    {
-      "seq": 62,
-      "prev_seq": 61,
-      "day": "2026-11-28",
-      "dushanbe_time": "2026-11-28 23:53",
-      "file": "2026-11-28/link_000062.json.gz",
-      "count": 38,
-      "size_bytes": 11991
+      "seq": 63,
+      "prev_seq": 62,
+      "day": "2026-11-29",
+      "dushanbe_time": "2026-11-29 05:09",
+      "file": "2026-11-29/link_000063.json.gz",
+      "count": 18,
+      "size_bytes": 4792
     }
   ],
   "daily_rollups": [
@@ -142,6 +115,12 @@
       "file": "daily/day_2026-11-27.json.gz",
       "count": 140,
       "size_bytes": 43055
+    },
+    {
+      "day": "2026-11-28",
+      "file": "daily/day_2026-11-28.json.gz",
+      "count": 159,
+      "size_bytes": 47772
     }
   ],
   "seen_uids": [
@@ -2889,6 +2868,24 @@
     "0c74b1bb5570b6b1",
     "8deb91788604953c",
     "f536c505a064d6dc",
-    "a17032ef661b4638"
+    "a17032ef661b4638",
+    "6e336a2e4eb006ac",
+    "fa61aa26ebc413c1",
+    "eeaedcf4f20265b5",
+    "90686784effc7652",
+    "843cb992080fb681",
+    "92585da3ce22c423",
+    "b1cc618f16aa104a",
+    "6a430142adc6c475",
+    "9f6cf4cb07bb753c",
+    "3967c52e54ca8b24",
+    "f6656f949c647b2a",
+    "f427b0d01e3e99b7",
+    "a352f59b03593136",
+    "8e5e79d0908d9261",
+    "18d9dbf63b47910b",
+    "c2ab75612fb8256a",
+    "394244c66e090359",
+    "69f40b17eb65424f"
   ]
 }
