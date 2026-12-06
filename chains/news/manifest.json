@@ -1,43 +1,16 @@
 {
   "format": "aliya-news-chain-v1",
-  "latest_seq": 77,
-  "updated_at": "2026-12-05 23:45",
+  "latest_seq": 78,
+  "updated_at": "2026-12-06 05:40",
   "recent_links": [
     {
-      "seq": 74,
-      "prev_seq": 73,
-      "day": "2026-12-05",
-      "dushanbe_time": "2026-12-05 00:17",
-      "file": "2026-12-05/link_000074.json.gz",
-      "count": 59,
-      "size_bytes": 18391
-    },
-    {
-      "seq": 75,
-      "prev_seq": 74,
-      "day": "2026-12-05",
-      "dushanbe_time": "2026-12-05 06:57",
-      "file": "2026-12-05/link_000075.json.gz",
-      "count": 40,
-      "size_bytes": 11826
-    },
-    {
-      "seq": 76,
-      "prev_seq": 75,
-      "day": "2026-12-05",
-      "dushanbe_time": "2026-12-05 15:04",
-      "file": "2026-12-05/link_000076.json.gz",
-      "count": 63,
-      "size_bytes": 20675
-    },
-    {
-      "seq": 77,
-      "prev_seq": 76,
-      "day": "2026-12-05",
-      "dushanbe_time": "2026-12-05 23:45",
-      "file": "2026-12-05/link_000077.json.gz",
-      "count": 38,
-      "size_bytes": 11023
+      "seq": 78,
+      "prev_seq": 77,
+      "day": "2026-12-06",
+      "dushanbe_time": "2026-12-06 05:40",
+      "file": "2026-12-06/link_000078.json.gz",
+      "count": 21,
+      "size_bytes": 6132
     }
   ],
   "daily_rollups": [
@@ -184,6 +157,12 @@
       "file": "daily/day_2026-12-04.json.gz",
       "count": 158,
       "size_bytes": 52491
+    },
+    {
+      "day": "2026-12-05",
+      "file": "daily/day_2026-12-05.json.gz",
+      "count": 200,
+      "size_bytes": 59329
     }
   ],
   "seen_uids": [
@@ -3712,6 +3691,27 @@
     "8d45932fe5ef834a",
     "37c2e11940c32188",
     "b7ad74a6fc09e172",
-    "57cba3a86d4c698d"
+    "57cba3a86d4c698d",
+    "5df223d49ee73139",
+    "e204d4242a64b399",
+    "37ffc592770aeb20",
+    "fc20e32f62450519",
+    "d6cb4388ce49dbcb",
+    "f5c4cefdfa6374c5",
+    "58abdaf25f30d3d1",
+    "edee6a1acf451a5a",
+    "83e441c71d606a3c",
+    "27396d531b1620b6",
+    "cbf1a920b024306e",
+    "97bea0f25694b91b",
+    "e1f834b8a121b5f7",
+    "b77e8b2e4043792d",
+    "67c232b1cbc97491",
+    "9b9684443f61f864",
+    "b8e4ccf65ca1284c",
+    "8f2a65751e3066aa",
+    "b1e05ac6314df9ba",
+    "00c1bd1beaa6de51",
+    "d35a713d2a85dd75"
   ]
 }
