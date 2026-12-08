@@ -1,34 +1,16 @@
 {
   "format": "aliya-news-chain-v1",
-  "latest_seq": 83,
-  "updated_at": "2026-12-07 20:53",
+  "latest_seq": 84,
+  "updated_at": "2026-12-08 09:43",
   "recent_links": [
     {
-      "seq": 81,
-      "prev_seq": 80,
-      "day": "2026-12-07",
-      "dushanbe_time": "2026-12-07 04:18",
-      "file": "2026-12-07/link_000081.json.gz",
-      "count": 17,
-      "size_bytes": 4154
-    },
-    {
-      "seq": 82,
-      "prev_seq": 81,
-      "day": "2026-12-07",
-      "dushanbe_time": "2026-12-07 09:23",
-      "file": "2026-12-07/link_000082.json.gz",
-      "count": 36,
-      "size_bytes": 9870
-    },
-    {
-      "seq": 83,
-      "prev_seq": 82,
-      "day": "2026-12-07",
-      "dushanbe_time": "2026-12-07 20:53",
-      "file": "2026-12-07/link_000083.json.gz",
-      "count": 78,
-      "size_bytes": 24368
+      "seq": 84,
+      "prev_seq": 83,
+      "day": "2026-12-08",
+      "dushanbe_time": "2026-12-08 09:43",
+      "file": "2026-12-08/link_000084.json.gz",
+      "count": 54,
+      "size_bytes": 16632
     }
   ],
   "daily_rollups": [
@@ -187,6 +169,12 @@
       "file": "daily/day_2026-12-06.json.gz",
       "count": 100,
       "size_bytes": 27727
+    },
+    {
+      "day": "2026-12-07",
+      "file": "daily/day_2026-12-07.json.gz",
+      "count": 131,
+      "size_bytes": 36852
     }
   ],
   "seen_uids": [
@@ -3946,6 +3934,60 @@
     "a6e88027bdc84037",
     "47837df31f38f301",
     "da632ad7bce52adc",
-    "9825994d34a9a497"
+    "9825994d34a9a497",
+    "878315d6b5dc162c",
+    "103e02f5e3872563",
+    "81bfc7ebabb88ec7",
+    "84e57b872ce3cec4",
+    "aac029196384aa2d",
+    "c67b1064ccd086ae",
+    "d7d5a0cfd2a991b4",
+    "49917b758e67666b",
+    "10b17a38e50fec4c",
+    "fcc902e304870534",
+    "9c999b91dde7f052",
+    "cbe54902be028013",
+    "edfdaff19cba66c7",
+    "f7d3185ba79e5632",
+    "2494900bb68d0ca2",
+    "40a6d0f75b07399b",
+    "b51da8938e12f815",
+    "deab2e89b9893272",
+    "df555c4dd40a0d73",
+    "49905de40c1af775",
+    "c10ff65528a8389a",
+    "55c360f764202053",
+    "b2afe8646b46188b",
+    "ce928f3f4a255d0e",
+    "c455860969ab569c",
+    "f5601bb55d11394a",
+    "34c8dc07827f27f8",
+    "35ee46a65e4d907a",
+    "f366b79db0f75016",
+    "0c4c09622c4a2319",
+    "4658e13cbfb10837",
+    "9596ac9350f28a26",
+    "81c2dba570796799",
+    "a5ea64407e39aa50",
+    "da783d3521493742",
+    "5f1e24d5f4184365",
+    "8e2723b0450c2614",
+    "e0d03d20b47584bd",
+    "97a461496e16eb12",
+    "4d84871b451d1c91",
+    "eccd9043ca646538",
+    "96575ba712bf7db0",
+    "59c849d4a7d73446",
+    "f07a119651c82872",
+    "2fc3f5f74dac81bc",
+    "a6a9e3cbf9645e0f",
+    "fe2603a609e9b312",
+    "39dbc6b9c9bd0d83",
+    "6b84c304bb952b23",
+    "4409a22e681ecf28",
+    "444ce8c98b0316ae",
+    "d79e2b6bb9d8d8f8",
+    "351777fe1573e857",
+    "2a59b2db713436ac"
   ]
 }
