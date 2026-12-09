@@ -1,6 +1,6 @@
 {
   "format": "aliya-micro-vectors-v1",
-  "updated_at": "2026-12-08T23:31:29Z",
+  "updated_at": "2026-12-09T11:13:12Z",
   "total_packs": 162,
   "total_books_indexed": 15700,
   "deep_pdfs_processed": 1566,
@@ -22,7 +22,7 @@
       ],
       "chunks": 2,
       "size_bytes": 2019,
-      "sha256": "333ca572eaae4549ed864e423b9e6cf46063c5f1877035da50e6cb297edc3233"
+      "sha256": "7fe7c205294fc728e7c1b95a5ed4ff58dc44f50d850d4b290f08fd8646c0998a"
     },
     {
       "id": "darsi_adabiyot_10",
@@ -39,7 +39,7 @@
       ],
       "chunks": 1,
       "size_bytes": 644,
-      "sha256": "f6b50bec024ca5f16f9f731535a2e60fbfbc8534710224821f6743c23f072848"
+      "sha256": "94445f170922a7f17967907893186863b472aa170c675fde3cbce2647cbfa271"
     },
     {
       "id": "darsi_algebra_10",
@@ -57,7 +57,7 @@
       ],
       "chunks": 220,
       "size_bytes": 77766,
-      "sha256": "7eadc4edaf390af30f59f0ba153f9283c1f212ffdc2bec253c59ac7449127730"
+      "sha256": "396875761cac2b85b02bf5d04b99fe4becdd18f67dcaa198a5364daf09233398"
     },
     {
       "id": "darsi_alifbo_1",
@@ -74,7 +74,7 @@
       ],
       "chunks": 7,
       "size_bytes": 4989,
-      "sha256": "9415f5fad2ca0b20f439c43a7039ea5c97ab59410a7fbdfbb532a9d4f1f40b47"
+      "sha256": "78962faa06eacd34e2fa8b93c31d1150fcca62e1632ae4ceff7c46d8309a6362"
     },
     {
       "id": "darsi_english_11",
@@ -92,7 +92,7 @@
       ],
       "chunks": 49,
       "size_bytes": 25572,
-      "sha256": "3434e7426743d788455a8e1da164bf13f2f28ba46891afbc938ef7a937fa3df6"
+      "sha256": "1753dc442aaad6694f41df71284d60604a4b3f1adb942ad38a74e5a26edb5adc"
     },
     {
       "id": "darsi_english_3",
@@ -109,7 +109,7 @@
       ],
       "chunks": 1,
       "size_bytes": 447,
-      "sha256": "b0617e2f856cf7aea37f430e5057b635b8a1bd893b59f9866f3d1ae70c2ecd6a"
+      "sha256": "a438d64c7950c0bf0b0fbdd7d71370ffae47e3dcd8b3d694beefb37591637d0b"
     },
     {
       "id": "darsi_english_4",
@@ -126,7 +126,7 @@
       ],
       "chunks": 55,
       "size_bytes": 22646,
-      "sha256": "c693500e82bfca340a7a1d0dbee479461d91eef70e9a29b8acf1f8a6867f5abb"
+      "sha256": "90ae0596e1a6ada2c1a0e0b720f69039b34f874b0826517b5842d87471ce87be"
     },
     {
       "id": "darsi_huquq_10",
@@ -144,7 +144,7 @@
       ],
       "chunks": 10,
       "size_bytes": 5833,
-      "sha256": "97f824fe295383768d7526c16ad858bc262711a33820788703be6e81e53bd6c6"
+      "sha256": "8678acb70ff7d21a0729e67d8f1815051f08f6b91fa1805857b3bd7945776fb5"
     },
     {
       "id": "darsi_huquq_11",
@@ -162,7 +162,7 @@
       ],
       "chunks": 14,
       "size_bytes": 8024,
-      "sha256": "71833c5752c616c62e4912e5c9fdfa3dde6243c7e7933de7f3a80b6107412740"
+      "sha256": "2ed16409cfd5ffb055aeb50547d7bcda6a827568afeab564257eb9f0cdc3a1c9"
     },
     {
       "id": "darsi_tabiat_2",
@@ -180,7 +180,7 @@
       ],
       "chunks": 25,
       "size_bytes": 14207,
-      "sha256": "07c496f3fe579bb75e60fb94363c75ef2e3df8c7c4af9c4f3a003ac2c5491b87"
+      "sha256": "dbbce6c64a24f50a3a823e33083d7d23ce8ae07740b6b157cdf3cc7cfe7998ed"
     },
     {
       "id": "darsi_umumi_1",
@@ -201,7 +201,7 @@
       ],
       "chunks": 153,
       "size_bytes": 66655,
-      "sha256": "45dabd75c6417b9e09b9cd351b47763e8b38ebfa3651d59fa37dcd43b0a02e47"
+      "sha256": "4a2c05a384b246900d74818ad1e10d39c832f382964433593e4d1ce12f8fd40f"
     },
     {
       "id": "darsi_umumi_10",
@@ -244,7 +244,7 @@
       ],
       "chunks": 400,
       "size_bytes": 160836,
-      "sha256": "fc1c2c4c7b1192060d65c50a9dfd7c3862489b2333664d156e3ce20862e035b6"
+      "sha256": "c9942c35ee047d25da65130693ee2324d582d5534cbda0a6586f7e0e306e9e1a"
     },
     {
       "id": "darsi_umumi_11",
@@ -280,7 +280,7 @@
       ],
       "chunks": 400,
       "size_bytes": 151628,
-      "sha256": "d340d683c1e561aa7334cb6496edf0a5b913ef46a429c410e17e288be2e608ee"
+      "sha256": "e1e53923ee49d5c7a59f891c499e165054e1dbfef1a00ec66c7e38ac9c9a64e6"
     },
     {
       "id": "darsi_umumi_2",
@@ -302,7 +302,7 @@
       ],
       "chunks": 400,
       "size_bytes": 190059,
-      "sha256": "724fa11679b63d4fbaa0b6584f6c115005c2eb6124205581045fed1992ff05fa"
+      "sha256": "6e1e71f3ca0e0c8a6fa7192cb24a0fefc2b3bebfd853d44838bb3293b259c4d8"
     },
     {
       "id": "darsi_umumi_3",
@@ -323,7 +323,7 @@
       ],
       "chunks": 400,
       "size_bytes": 197139,
-      "sha256": "14649f460e7205488235a171d71ee275d97cf7e915ec8d108257f418d472b914"
+      "sha256": "89aaebbfb9b0f50bc48b63986d6ef123f7a54d157c8f378e5bca799899997cf8"
     },
     {
       "id": "darsi_umumi_4",
@@ -345,7 +345,7 @@
       ],
       "chunks": 400,
       "size_bytes": 188844,
-      "sha256": "b252d5bc6fc4ac8f29d6ac31bcc0c5e568f1db844136559bfc291117dedc5045"
+      "sha256": "e1d246eab935d4f2e4577cd0f03bca6709a7b0a502c72d39e3f778acff6e0c84"
     },
     {
       "id": "darsi_umumi_5",
@@ -378,7 +378,7 @@
       ],
       "chunks": 400,
       "size_bytes": 202372,
-      "sha256": "fe213368d96bab60680ff928351e1ab3bdcce598ac84249f3d8dcb83ddc5b6bd"
+      "sha256": "c3b977b663c1d607a33a7b2c361e02dfb76b409c417fc682c2268a3d5468020d"
     },
     {
       "id": "darsi_umumi_6",
@@ -410,7 +410,7 @@
       ],
       "chunks": 400,
       "size_bytes": 183319,
-      "sha256": "b3d905aa33cb0989b2a19a5f92453539b3d1d0dc374762050184c55d489bcdf8"
+      "sha256": "3c7353a9ced9ffa6611a1db46b621b4506901466e2713f9911fff6823dd1f548"
     },
     {
       "id": "darsi_umumi_7",
@@ -446,7 +446,7 @@
       ],
       "chunks": 400,
       "size_bytes": 176374,
-      "sha256": "ceeddb4044e59bfd9d3ee95e939f8cdd3834dd4743070301778f8012aff1d76c"
+      "sha256": "a8262971dc820788d98e447c0c420f0741115a212d79e088d7886d11b74ef50e"
     },
     {
       "id": "darsi_umumi_8",
@@ -489,7 +489,7 @@
       ],
       "chunks": 400,
       "size_bytes": 192201,
-      "sha256": "82f2de38b3e05795a4885ba6b9666bf71132f00bd3a32fbd599d132000e087d2"
+      "sha256": "50a6b8807c8c17cdcb63bd41b14c0d9790cb7368622aae3b67e1518cc5b620c8"
     },
     {
       "id": "darsi_umumi_9",
@@ -531,7 +531,7 @@
       ],
       "chunks": 400,
       "size_bytes": 204203,
-      "sha256": "616fe7e63824e183ab7228b692865d6fecaa971e6b982357f42500697aa3fe7f"
+      "sha256": "8fe06ca22b3bc67359f6e0a434f4ba7ef56cc16fc4605a483aaea897300674af"
     },
     {
       "id": "darsi_zaboni_modari_1",
@@ -548,7 +548,7 @@
       ],
       "chunks": 34,
       "size_bytes": 19005,
-      "sha256": "f4361f5b0c4d642f79ed9fc398048bfb778a7081d1749e238a6211c813fd4c9e"
+      "sha256": "1a2cfdb70880945f9d965e4cab9feb9ff64424197d4ccbb61a40b1ecad12075e"
     },
     {
       "id": "lib_adabiyoti_bachagona_folklor",
@@ -568,7 +568,7 @@
       ],
       "chunks": 6,
       "size_bytes": 1059,
-      "sha256": "574b944ab575c7177e6d4662a25e56ac9b9519976a5678ad42d6093beff8dbb2"
+      "sha256": "9f391ed0d32b7b90dce0456cddbb168f99d60b7b65e17884ec87b63925895478"
     },
     {
       "id": "lib_adabiyoti_bachagona_kitobho_az_usaid",
@@ -631,7 +631,7 @@
       ],
       "chunks": 49,
       "size_bytes": 4508,
-      "sha256": "4bbf8f4975fb0a6c16de676c5072ee265bf47a327f3a3683e1e0a13f7cde0b0e"
+      "sha256": "9496a2a79dff606d16035d890990ea7b63e9bd35b5cc36e61b03a74c313ae9aa"
     },
     {
       "id": "lib_adabiyoti_bachagona_nasr",
@@ -703,7 +703,7 @@
       ],
       "chunks": 400,
       "size_bytes": 28464,
-      "sha256": "81b62f9a57f44fa1fc3f0795a87066a6d58385b072a4a0154d8da4bc18441e09"
+      "sha256": "dd367e3a32f5a33c54cfe70934035dfb7644296a0c59cd45ca0fe4d25c00aea2"
     },
     {
       "id": "lib_adabiyoti_bachagona_nazm",
@@ -722,7 +722,7 @@
       ],
       "chunks": 5,
       "size_bytes": 844,
-      "sha256": "8d40ac7107867fec4c213a4661070f3bc3f3c29dc3edc68ddf7fee961547652a"
+      "sha256": "96c4ac822f3209d81d4fe2359860d6bb8697848ea0cd24cf7978ab463bcb18e5"
     },
     {
       "id": "lib_adabiyoti_ilmi_ommavi",
@@ -794,7 +794,7 @@
       ],
       "chunks": 220,
       "size_bytes": 25804,
-      "sha256": "bfb56d76f4d962897049978c1c25c4d05f5a2f1cf8aed05b3d82a9061daf7709"
+      "sha256": "b8e40dfe2ff98685328c4761f3898d50aa045b04027c9ac349c5a4af4a581eb4"
     },
     {
       "id": "lib_adabiyoti_jahon_falsafa",
@@ -809,7 +809,7 @@
       ],
       "chunks": 1,
       "size_bytes": 498,
-      "sha256": "9fe06a3deadc1af90d81a2798209e5515034e35605922a4e67b75d466d985e02"
+      "sha256": "e657675182454104373450c7c26f3ed46698b04bd03f9c878ac44f540d855013"
     },
     {
       "id": "lib_adabiyoti_jahon_nasr",
@@ -841,7 +841,7 @@
       ],
       "chunks": 18,
       "size_bytes": 3111,
-      "sha256": "dd217ed8f3f0fb8ac1481eb182864f9189fb907bd21b836fdd53484d8d4031ef"
+      "sha256": "c8e4371baf463650f5d476189e8b992440e0f0c2caf6c404b958eed9e7bf1b0c"
     },
     {
       "id": "lib_adabiyoti_klassiki_adabiyotshinosi",
@@ -856,7 +856,7 @@
       ],
       "chunks": 1,
       "size_bytes": 531,
-      "sha256": "d7056ec9a6f431cf9653df47aafd9721c76e185769b4b1ac95905d8e9f7f39d3"
+      "sha256": "6ea75edbec3c91e4003e0144aa5ab5b47ad8706bab44540d0e061055c09d7f51"
     },
     {
       "id": "lib_adabiyoti_klassiki_din",
@@ -871,7 +871,7 @@
       ],
       "chunks": 1,
       "size_bytes": 506,
-      "sha256": "8cf33d11767e0cb7932fd873246d7a26d2493b4dce8eaaeb1f4a243ffc06025f"
+      "sha256": "5b7d1e1ab8d618824f1989499a2bf55e6caaa53083eae8d10c7c09a36b3bb881"
     },
     {
       "id": "lib_adabiyoti_klassiki_ilmi",
@@ -888,7 +888,7 @@
       ],
       "chunks": 3,
       "size_bytes": 901,
-      "sha256": "b8b36759723af649025f174486828570a477470c846598867b369c28e0ba5673"
+      "sha256": "fd41af9fe2fc89e33258b4aff47c095a35e6c2aab23ab403c0f7c6cba14e7fde"
     },
     {
       "id": "lib_adabiyoti_klassiki_nasr",
@@ -918,7 +918,7 @@
       ],
       "chunks": 16,
       "size_bytes": 2602,
-      "sha256": "7930c4c8c3a2bcf590956d7aa76fce0f132fe66837f4c3753ec1a3c3de8c0d45"
+      "sha256": "9334b3967ebe84ccd8a3049ac8299b99c8c15fda4b693e118007f8937d8b1913"
     },
     {
       "id": "lib_adabiyoti_klassiki_sher",
@@ -990,7 +990,7 @@
       ],
       "chunks": 101,
       "size_bytes": 9550,
-      "sha256": "b48fb1943ee473c0a39ccb2b5686fb18f8b3301e7260612a58e616935ab8850b"
+      "sha256": "c097d620110ff84b0045713818f7f3c50afba76cd23fe15e104e4259cecb5e65"
     },
     {
       "id": "lib_adabiyoti_klassiki_tarikh",
@@ -1006,7 +1006,7 @@
       ],
       "chunks": 2,
       "size_bytes": 674,
-      "sha256": "45ea6cae6f7217bfd579c87aa5e8025e01e7220eddf594ccf7970304fb7ec7fb"
+      "sha256": "f726c7e7d4d693254f297d8d982f1bbb721eff776cceb65844bd08588201af04"
     },
     {
       "id": "lib_adabiyoti_muosir_hikoya_va_qissa",
@@ -1078,7 +1078,7 @@
       ],
       "chunks": 150,
       "size_bytes": 17142,
-      "sha256": "872590802bb3e8d82e30480e578e4f1dbe2ebe487e6f47fd96687a6cd18c86b5"
+      "sha256": "7d402e9f7b2c44a5b8fd7edf4040f18c0d8ce5b7a5905129de01ffec0baa25b2"
     },
     {
       "id": "lib_adabiyoti_muosir_povest",
@@ -1098,7 +1098,7 @@
       ],
       "chunks": 6,
       "size_bytes": 1272,
-      "sha256": "1918e4e06d29788dfbd5722efa5d9bba1e161a6daf83fd11ef6aa9badf1302ad"
+      "sha256": "ce179861f87dad3e5a239906f9181e97bafda5e8c33b19f2cb7e5cc645cfe6e7"
     },
     {
       "id": "lib_adabiyoti_muosir_publitsistika",
@@ -1114,7 +1114,7 @@
       ],
       "chunks": 2,
       "size_bytes": 717,
-      "sha256": "1c84a29f4e40b593ff6662610ef2781d848ff949e34de9a8e86ab175dc444131"
+      "sha256": "ec71fc2d296d204e3aa1b17e93746aa8a68de556dd4729b8264687b7b3b6acef"
     },
     {
       "id": "lib_adabiyoti_muosir_roman",
@@ -1146,7 +1146,7 @@
       ],
       "chunks": 18,
       "size_bytes": 2759,
-      "sha256": "42f100f10ecbd64dc27648f36bcf926118dbb7e821d3df64bb9e1f3565836bdf"
+      "sha256": "bb326e389ecab70c7d008556e28cb11f1b66e7587e8801760b4fae15e635f9e0"
     },
     {
       "id": "lib_adabiyoti_muosir_safarnoma",
@@ -1162,7 +1162,7 @@
       ],
       "chunks": 2,
       "size_bytes": 662,
-      "sha256": "e7eada1160333222a979a7d87c7997a8d0ae4acd5556e3df025d7f7f66d3bf0d"
+      "sha256": "710a25db9a5fda892312f2c8036aee7cc546e58fdbe4eefe38a9cfbaa49cfe34"
     },
     {
       "id": "lib_adabiyoti_muosir_sher",
@@ -1234,7 +1234,7 @@
       ],
       "chunks": 233,
       "size_bytes": 26322,
-      "sha256": "4bf8e6b9d764d7ff68dcb9820056036ec2b264431418e1a27775a89e30c66bd8"
+      "sha256": "0c98e33765b6617060858bbe57af31a6ae441c86a63dff8e49d6364665ec7d45"
     },
     {
       "id": "lib_asarhoi_talimii_khoriji",
@@ -1306,7 +1306,7 @@
       ],
       "chunks": 400,
       "size_bytes": 34966,
-      "sha256": "1021901796948cb73dec677332b7f497de0d19e59a627034f780d7663d3f3358"
+      "sha256": "1df6880cd17dbbd844ea44656002966cb047c37993c948ca7d1763c0d60e4a54"
     },
     {
       "id": "lib_biologiya",
@@ -1378,7 +1378,7 @@
       ],
       "chunks": 219,
       "size_bytes": 22923,
-      "sha256": "3f9a8726e9894f0f74746a10232909c0766a7dd5c244df73e413f29d0a1ff978"
+      "sha256": "05dde7f6087347c010356e3f105a57c5b2f27205ee506026d956cfc0e01f8d53"
     },
     {
       "id": "lib_bogh_va_polez",
@@ -1393,7 +1393,7 @@
       ],
       "chunks": 2,
       "size_bytes": 633,
-      "sha256": "97d1fe6886d43f548bf850d1703f126720deacae1e5cac60f056e7254c8d482b"
+      "sha256": "608650c6088048cd296d012c647238d00b64fa29c0316e6e92b94f5b181a1748"
     },
     {
       "id": "lib_chiston",
@@ -1410,7 +1410,7 @@
       ],
       "chunks": 5,
       "size_bytes": 580,
-      "sha256": "e08bc4012b79bc1b3d557f534db3e48eeab5631fe7cdd0e220538e0bb062aa3c"
+      "sha256": "831ab3304bf80ce1df93513e070fa20d352294e0696d31f7d16e3b02a94227c6"
     },
     {
       "id": "lib_digar",
@@ -1426,7 +1426,7 @@
       ],
       "chunks": 3,
       "size_bytes": 651,
-      "sha256": "709e7318c863d81987a67d8a155dc36d30f6c9ae98a2738cd33f4552720b57aa"
+      "sha256": "aa52109149411dfa4806c04ed0cc7a98c914b31660a0aea2ba0267a0917df1f5"
     },
     {
       "id": "lib_falsafa",
@@ -1498,7 +1498,7 @@
       ],
       "chunks": 400,
       "size_bytes": 37737,
-      "sha256": "cf2593d6700daca6564803e9d363e00c3d4b7bcea4a14e3478d0a235bddb5f92"
+      "sha256": "ad39d3d3988b79390b4e0026820f64e310af26c1ee68b67d84c3ef8910fd2aa2"
     },
     {
       "id": "lib_fantastika",
@@ -1534,7 +1534,7 @@
       ],
       "chunks": 23,
       "size_bytes": 2591,
-      "sha256": "476a3314f8ec75f3fa51356fbd182e1a9a34bf20f03dfee186aa666cc778d1ea"
+      "sha256": "36e350e105aa9babcd586c35460f49810384667ea44c23769fd80c3a89799999"
     },
     {
       "id": "lib_farhang_lughat",
@@ -1554,7 +1554,7 @@
       ],
       "chunks": 6,
       "size_bytes": 1312,
-      "sha256": "33ea978a4773fc214fabe2b8be1fe873e4c827f2dcbc3bdf21d947d1a293c9fe"
+      "sha256": "dadd3d5c69eca95d1b1924e970f5c9fc1ac2377baedee53f190d6f628a9c8226"
     },
     {
       "id": "lib_farhangshinosi",
@@ -1626,7 +1626,7 @@
       ],
       "chunks": 400,
       "size_bytes": 39671,
-      "sha256": "3f13d840ea9e911b25b0d1027eb9216f694c78b7b725b8b9f9d6a53e419e755d"
+      "sha256": "829feac3c3fd5d57b307e06b3d5913d821aaf6b9748e2e05cafe5fb5f89793a2"
     },
     {
       "id": "lib_filmsozi",
@@ -1644,7 +1644,7 @@
       ],
       "chunks": 5,
       "size_bytes": 908,
-      "sha256": "5c38a3046c14fe418651e9b83f3371b6c40e8de2f9d459f7b6e5cba3efa960f6"
+      "sha256": "14e5b8ae293c3ea33222275d6394e63b6a9f99b4ae00f3588a16b54d18dafff4"
     },
     {
       "id": "lib_fizika",
@@ -1668,7 +1668,7 @@
       ],
       "chunks": 11,
       "size_bytes": 1641,
-      "sha256": "9070be877d1c7d7ba63c1c84f245ba8c79c925731429edac41117f666da9590f"
+      "sha256": "41cf21a8d245c633ae2376c4b8c7da992fa7a6156641020a49c85b55ba1b8de0"
     },
     {
       "id": "lib_ghayra",
@@ -1740,7 +1740,7 @@
       ],
       "chunks": 137,
       "size_bytes": 9799,
-      "sha256": "cd000033094a6f5cd9161c1654cf12f72849d3c58571cbc0cac18ec1898a29d0"
+      "sha256": "9947a2c468ee448d934e0b0afce1cf4fa144511da6d07b071cab941992643b6e"
     },
     {
       "id": "lib_huquqshinosi_qonunguzori",
@@ -1803,7 +1803,7 @@
       ],
       "chunks": 51,
       "size_bytes": 4774,
-      "sha256": "4506e897cf689f8c7198dc6a3424aacf8c115e9677f01875285e98b441c9347c"
+      "sha256": "1e75bcc6aa26c2f86543f36c1cfe3331140c80de50a6ef24bb337dc8b11381a0"
     },
     {
       "id": "lib_idora_intikhobi_korkunon",
@@ -1819,7 +1819,7 @@
       ],
       "chunks": 3,
       "size_bytes": 728,
-      "sha256": "b705607d9e05e0ee0f2ba547e8ae6252e6fc60fd3270d7a52eda2ae2d1841d77"
+      "sha256": "5f631cbb1ee35853f8c283c924cac1f6072f162e1fe65912fa7e98ae02fff8cd"
     },
     {
       "id": "lib_ilmi",
@@ -1847,7 +1847,7 @@
       ],
       "chunks": 15,
       "size_bytes": 2798,
-      "sha256": "e3a76113a8638f21d703b195fadf07cd33c25d3db489c265143bff22d8e5452b"
+      "sha256": "228058032d40fc7d83b51e01291e422a17fbb8812bcf70b928ce1dfd565091ed"
     },
     {
       "id": "lib_ilmi_adabiyotshinosi",
@@ -1865,7 +1865,7 @@
       ],
       "chunks": 4,
       "size_bytes": 1110,
-      "sha256": "fed00fa485f9ed1c0c7f82119b3d8a62122dc6213e22c335362723f1e9d72181"
+      "sha256": "a28f3eee3e2d3f7ce8cb239e44e98168381e44ad896dee7039b946d5adc1b023"
     },
     {
       "id": "lib_ilmi_falsafa",
@@ -1895,7 +1895,7 @@
       ],
       "chunks": 16,
       "size_bytes": 2635,
-      "sha256": "8c9331605e1c270757071087db62ef3151ea3b947bf07161ca81a9ddb1487cb5"
+      "sha256": "e189ca2f0bb88e632ff1805e45fba56cd485abb6438b7d398e3b9e922113ff7a"
     },
     {
       "id": "lib_ilmi_huquq",
@@ -1910,7 +1910,7 @@
       ],
       "chunks": 1,
       "size_bytes": 465,
-      "sha256": "6b4ac6d4aa69d037bf1102cbdf098ff644b14b4be07ddf260a1806d9bdaeda08"
+      "sha256": "d137245e5598240fc87a96df2f2e53c29a59b3bc18534bd486e0140ffa937b8e"
     },
     {
       "id": "lib_ilmi_informatika",
@@ -1935,7 +1935,7 @@
       ],
       "chunks": 11,
       "size_bytes": 2114,
-      "sha256": "b4ce4d99367fa8a2cefa757fb0f2bd49e400ffda8ba77bde256970fdafd918f4"
+      "sha256": "91fd80b10b94c55b3377ecbadc6aef8a4fb603d887e918ecbc2b90c0dce92b18"
     },
     {
       "id": "lib_ilmi_kimiyo",
@@ -1950,7 +1950,7 @@
       ],
       "chunks": 1,
       "size_bytes": 517,
-      "sha256": "2852817a6c2a100710e08a43fcbf7fe4c792494e2f2ce51a4a616dda46fe8192"
+      "sha256": "33e32647bb3089199c10f9b96f0c65771cd5fdc1f44a54cd9da33759b57ddfce"
     },
     {
       "id": "lib_ilmi_matematika",
@@ -1968,7 +1968,7 @@
       ],
       "chunks": 4,
       "size_bytes": 1107,
-      "sha256": "994f75139d28aa278fa7006faac7398f62271daa4adf5b28c294471fc999fa28"
+      "sha256": "a006b026120cf7674640a4a9cfdcf9b52109dd750f1cee214bc5a5440129478c"
     },
     {
       "id": "lib_ilmi_pedagogika",
@@ -2004,7 +2004,7 @@
       ],
       "chunks": 22,
       "size_bytes": 4020,
-      "sha256": "3cf65026ca2030d160d9c547de34cb6d88c7834a1cfbd4004ebf2db1bb1dd906"
+      "sha256": "c69c133a67c954c6195b9cff7d31075e5406dfc4c26bff24c8b836208acab852"
     },
     {
       "id": "lib_ilmi_psikhologiya",
@@ -2022,7 +2022,7 @@
       ],
       "chunks": 4,
       "size_bytes": 978,
-      "sha256": "e94b950fdd2112d1eb9f771c419b6a9197fc600244705c87c7050d4c138d57c0"
+      "sha256": "333766cf1ee1fba61e3f844c2ca73a3fd00f095b583da0ead0b8d52502a045f2"
     },
     {
       "id": "lib_ilmi_siyosatshinosi",
@@ -2039,7 +2039,7 @@
       ],
       "chunks": 3,
       "size_bytes": 815,
-      "sha256": "c67f3b114dfdfb7054e6e2805444d9e1ef63bc3eb003bcf5a2987c80fe1de93d"
+      "sha256": "a6c0a0910c8067f2a07a742a17d879323ebaca967ab8acdd594637ee566d50ce"
     },
     {
       "id": "lib_ilmi_tekhnologiya",
@@ -2054,7 +2054,7 @@
       ],
       "chunks": 1,
       "size_bytes": 486,
-      "sha256": "8184ad2652b881d52b63bda659938e2766bbff4249c02eded8ae80c450c3e086"
+      "sha256": "4093fe1ace613188489be58aa04982fde84d40467874700754930cb124f8aa95"
     },
     {
       "id": "lib_ilmi_zabonshinosi",
@@ -2077,7 +2077,7 @@
       ],
       "chunks": 11,
       "size_bytes": 1698,
-      "sha256": "357f5c09a05d275dba54ded897da815f887e25be2e38a5b4b762409d812798e5"
+      "sha256": "c28ee11663b3d5b6b8aca31c9d9bb3961b49d4aac106a7663305655cc75e7352"
     },
     {
       "id": "lib_informatika",
@@ -2106,7 +2106,7 @@
       ],
       "chunks": 17,
       "size_bytes": 2195,
-      "sha256": "494852a887c4eee711ada6487e0fa8972dbcc6b5a764b60b69a3b1284995a034"
+      "sha256": "1aaf6269a55e4b642ff707f793b55e8832623875bcde37bd2e7666340d9249ad"
     },
     {
       "id": "lib_iqtisod",
@@ -2175,7 +2175,7 @@
       ],
       "chunks": 56,
       "size_bytes": 5225,
-      "sha256": "b797722df7bb59d453211bc6ccfcdf392da98d339cc45c77ffb50edcb66b1399"
+      "sha256": "f04c9b5e9cff00b357efa216d71839db8fd7dccf23455293b0905383946027ec"
     },
     {
       "id": "lib_iqtisod_bukhgalteriya",
@@ -2192,7 +2192,7 @@
       ],
       "chunks": 3,
       "size_bytes": 801,
-      "sha256": "a1e769b2417c0beae7006359da050b544a3f9d6f87756c3c53e40121bf16af54"
+      "sha256": "eb6843259ab8792f16e6a7d0462d5bc766a3a2c24d81151e33c7708e8f54c2a0"
     },
     {
       "id": "lib_iqtisod_iqtisodiyot",
@@ -2207,7 +2207,7 @@
       ],
       "chunks": 1,
       "size_bytes": 446,
-      "sha256": "252768e079913e6e642b3a6eba5c23240568c40017555f3f00a3862c7729be20"
+      "sha256": "888db3a6c30c0c127442ed602d35928f4987bd74be695661e3de7bf76168bac8"
     },
     {
       "id": "lib_iqtisod_marketing",
@@ -2222,7 +2222,7 @@
       ],
       "chunks": 1,
       "size_bytes": 504,
-      "sha256": "44367c1f499226144a6c90e9506d941e93e250a2177fc536a2578f8029220b5b"
+      "sha256": "71615d4013b77871df8c462394f240525a98773141263c54fa2d8999255f812c"
     },
     {
       "id": "lib_iqtisod_moliya",
@@ -2240,7 +2240,7 @@
       ],
       "chunks": 4,
       "size_bytes": 981,
-      "sha256": "3741720fa12c2a1e273ff3d7210bdd78b0f682f8a04747a6bddab1fc997239ae"
+      "sha256": "57a30a48ec98a0dfbedef272eca4845b89134cddf65d0797a792ae26f1059c01"
     },
     {
       "id": "lib_islomi",
@@ -2254,7 +2254,7 @@
       ],
       "chunks": 1,
       "size_bytes": 374,
-      "sha256": "5042047bb0fb144b119202c525abe358f808c12d0dd967bfbc1c02944c65f297"
+      "sha256": "cc8d1e23ea6c1ae0110a952150f3fe8e314cf70cbca31ec48321793789410ea9"
     },
     {
       "id": "lib_islomi_akhloq",
@@ -2274,7 +2274,7 @@
       ],
       "chunks": 6,
       "size_bytes": 1355,
-      "sha256": "778723b8c66ce94d489f45346ebca62eba166ea272362b32a6f8845bfa154c40"
+      "sha256": "5c6b7c1abfdde887fd4da630a74d2223a4754a5e6e5c2694ea2ebfa9627dc6ee"
     },
     {
       "id": "lib_islomi_digar",
@@ -2326,7 +2326,7 @@
       ],
       "chunks": 38,
       "size_bytes": 5828,
-      "sha256": "2057f7b93fc3f387f8a4963989aae39b81f8ca12d5c776c5c4b92584ac833623"
+      "sha256": "18b41b0c2dcbe90d03a0d98633a4d5a9aea0b89193af6adb893f6ab8331b75b1"
     },
     {
       "id": "lib_islomi_fiqh",
@@ -2341,7 +2341,7 @@
       ],
       "chunks": 1,
       "size_bytes": 536,
-      "sha256": "2a2ff87ad9cfa2c29c219dfd7cc0d638357dc7cdacfd0991c0a2f43339d55e5e"
+      "sha256": "6ef037dcb96e65063a82ee029baef175aa4abbea90ad713e53790fcf9194497e"
     },
     {
       "id": "lib_islomi_hadis",
@@ -2359,7 +2359,7 @@
       ],
       "chunks": 4,
       "size_bytes": 982,
-      "sha256": "658648f27606059815b41cd6d2ea33d7745db2e6831b38a4cb0b6848b395a84e"
+      "sha256": "8824978d1e2b9dc3124e4ff0d635545c3cea977de7970b513ab8a46d7a72d175"
     },
     {
       "id": "lib_islomi_quron",
@@ -2377,7 +2377,7 @@
       ],
       "chunks": 4,
       "size_bytes": 842,
-      "sha256": "896692f7d8d889e38eada2de25a722f440ff9985c23d862268a65c87620e9cf4"
+      "sha256": "382bc0cf2f6b8f8cc56e3720465466dd382ff054698452f29f5560e12408dd2c"
     },
     {
       "id": "lib_jughrofiya",
@@ -2417,7 +2417,7 @@
       ],
       "chunks": 27,
       "size_bytes": 3162,
-      "sha256": "f23d85b978783db508b122e13c5ce99d69b17360f5d568946f638c9a9d01e9de"
+      "sha256": "32b2b60a86d67b18ccfaf619660bbfa69332075a7716ecb29c8ee4321dc623b5"
     },
     {
       "id": "lib_kamoloti_shakhsi",
@@ -2456,7 +2456,7 @@
       ],
       "chunks": 28,
       "size_bytes": 3836,
-      "sha256": "014ca53e99e402ace1059963636d5056ea96df641477f62c5b795d355626c743"
+      "sha256": "df006749e08aeb0496b753f37997870089b4412980d3a8c6bfb8190bc8e93f3d"
     },
     {
       "id": "lib_khud_bisoz",
@@ -2483,7 +2483,7 @@
       ],
       "chunks": 14,
       "size_bytes": 2078,
-      "sha256": "2bf24a0d38b9effd5500bf755a5afc5248c7710472b455cbcb1c793bb9d6193e"
+      "sha256": "d939dcaa62a013e623807596d2a1b344468a9458d30d46fb618cb9c5a2c0cf5b"
     },
     {
       "id": "lib_kitobho_baroi_peshvoi_millat",
@@ -2500,7 +2500,7 @@
       ],
       "chunks": 4,
       "size_bytes": 1063,
-      "sha256": "6c6087537735337c263995227a5c89f19c5b6242ce4c4d99902c20f8a45bfdd9"
+      "sha256": "dea935ca6fecd9c01d1076678be8b9f259e1ab6692b46299ca9d9bb55cba1457"
     },
     {
       "id": "lib_kitobhoi_darsi_sinfi_1",
@@ -2521,7 +2521,7 @@
       ],
       "chunks": 7,
       "size_bytes": 973,
-      "sha256": "31e5e724eaa0bfc0c283e7b60eae9bb26aef986ee3ce59898173c9bbf7a06083"
+      "sha256": "b0753c5e291193159b279b90a449a9de6482e59182930d60eb4ed5c77ba29a29"
     },
     {
       "id": "lib_kitobhoi_darsi_sinfi_10",
@@ -2560,7 +2560,7 @@
       ],
       "chunks": 25,
       "size_bytes": 2099,
-      "sha256": "f58e8e4ee8bf01774edc1d53b164d99a6f1e47a7163302ab18c01339bc579d0d"
+      "sha256": "867413f4887aa55b7b6c6da466dee4be1304b13b2cb072e6cd71fb3e3105c857"
     },
     {
       "id": "lib_kitobhoi_darsi_sinfi_11",
@@ -2605,7 +2605,7 @@
       ],
       "chunks": 31,
       "size_bytes": 2578,
-      "sha256": "7aa7ab9eeea04ea3590a5a7be96eac71dea6ae7b2b457784c4ba3794983e44bd"
+      "sha256": "da259091373e1bafc4462f87775ab1bd40416a9373f419f2e909daff2f533e21"
     },
     {
       "id": "lib_kitobhoi_darsi_sinfi_2",
@@ -2627,7 +2627,7 @@
       ],
       "chunks": 8,
       "size_bytes": 1012,
-      "sha256": "d8a06be29e1eb9f671076029b9c2bc36ebce6f75c7db37ee8aecd50c5c053dd3"
+      "sha256": "2512ec00dec0337a4a4d3dcd5639e39fa53e975202c70a5bdc60a67c09aa1323"
     },
     {
       "id": "lib_kitobhoi_darsi_sinfi_3",
@@ -2656,7 +2656,7 @@
       ],
       "chunks": 15,
       "size_bytes": 1306,
-      "sha256": "cd33ebe908f06b3873e4d7905f24955991f78d2a474c81e00d1b7d85751104cf"
+      "sha256": "f603f9b24d6a9724613230ca9fc553e52e87656334a4c6a745440f322372b3bd"
     },
     {
       "id": "lib_kitobhoi_darsi_sinfi_4",
@@ -2679,7 +2679,7 @@
       ],
       "chunks": 9,
       "size_bytes": 1188,
-      "sha256": "e9f6185d4740da34b6f2f60f973a83d82145bc6bfea9818d4979b6c9baef3b69"
+      "sha256": "ba085f3cd4da5a1cd952ebd90bb90adb6366256f683399aeb192822895c69276"
     },
     {
       "id": "lib_kitobhoi_darsi_sinfi_5",
@@ -2715,7 +2715,7 @@
       ],
       "chunks": 22,
       "size_bytes": 2101,
-      "sha256": "2d18c8fd90397375ea304653ce0b1c1ee0c28239b0945209f34d7be4dc1d7af0"
+      "sha256": "14f17e72fb1658f95e5cc1483efbc899213fb5d565a4bd31f1998a5646db5ea8"
     },
     {
       "id": "lib_kitobhoi_darsi_sinfi_6",
@@ -2758,7 +2758,7 @@
       ],
       "chunks": 29,
       "size_bytes": 2766,
-      "sha256": "d5df338fb75895df2b6eefb8c8f056164d9376c8274c9f286d506e2cb600faed"
+      "sha256": "aba3a77931f521f18a468b9d4ded8ce98ab49cd5a65c00d7bf6ec65df5ef1427"
     },
     {
       "id": "lib_kitobhoi_darsi_sinfi_7",
@@ -2793,7 +2793,7 @@
       ],
       "chunks": 21,
       "size_bytes": 2079,
-      "sha256": "cdf9fb6ae5c6f15dc71cf56bb1fc68cc0f6cb85e0607c2b0de07f5a6948f4be0"
+      "sha256": "2a751578f8671327496a3a82105c9b0dd7e30f1a3a9a9a17a42d3ffb0ee03d0b"
     },
     {
       "id": "lib_kitobhoi_darsi_sinfi_8",
@@ -2835,7 +2835,7 @@
       ],
       "chunks": 28,
       "size_bytes": 2587,
-      "sha256": "65fa1b42b2298576ac1add8d6056cf14da7388909f8ad5849a81fc69025f766d"
+      "sha256": "c1b9ebb2762debaba3ce844412359d3c55847ffcf3aa1952a3f599482e41f7ff"
     },
     {
       "id": "lib_kitobhoi_darsi_sinfi_9",
@@ -2878,7 +2878,7 @@
       ],
       "chunks": 29,
       "size_bytes": 2274,
-      "sha256": "d2930b42c129e353fc8267127ac6c6ccd1651f7f56d06e1937dc55fbe918def5"
+      "sha256": "7ad405d9f66e1c40999a151221ce6306aa800e158ac8dfff10f73ebceca71073"
     },
     {
       "id": "lib_malumotnomaho",
@@ -2892,7 +2892,7 @@
       ],
       "chunks": 1,
       "size_bytes": 411,
-      "sha256": "e7268ff108af8c754889166ba3e3b3732a07990667409a0a1383df226c01f645"
+      "sha256": "fb081bba369725c2b12968ed0a2a9f40335023c232b36fef935a16fb68209e2d"
     },
     {
       "id": "lib_manbahoi_digar",
@@ -2938,7 +2938,7 @@
       ],
       "chunks": 34,
       "size_bytes": 4436,
-      "sha256": "53a7740add4082aee21340fdc6fa99f16cdec316657e63f6059e69b2869d3457"
+      "sha256": "94ef9a5262ca7aa8cdcf445a9d5027a7861d228cdefd9d7482810fc4160085a8"
     },
     {
       "id": "lib_mazhakavi",
@@ -3001,7 +3001,7 @@
       ],
       "chunks": 50,
       "size_bytes": 5984,
-      "sha256": "41e189f28b9399ddfa9f2a148ecfe126879e80cf6847c7d53ead71b7f3294be7"
+      "sha256": "3917e1a5be368fb8990bac64ef5b434d4b3eabe7cf403a48d5482d52f476141c"
     },
     {
       "id": "lib_musiqi_raks",
@@ -3016,7 +3016,7 @@
       ],
       "chunks": 2,
       "size_bytes": 569,
-      "sha256": "3f289a6c8acb61a9284478f08629cb499d1acda2b583c22f8f216aa72776ba8b"
+      "sha256": "dbf6602cd1c3910670c822023beeaef2079719fcbe90790f8b6e011c90358ea1"
     },
     {
       "id": "lib_nasr",
@@ -3046,7 +3046,7 @@
       ],
       "chunks": 17,
       "size_bytes": 1930,
-      "sha256": "ee320e0f32a0cbcf3e5dec85dea8e95b0a2690414e5fd819cf67a6bac24ccbea"
+      "sha256": "c9c4e681a485ca81a4ed1b3a222bd155f985473da429f67523da5dfce5f1dbab"
     },
     {
       "id": "lib_pedagogika",
@@ -3118,7 +3118,7 @@
       ],
       "chunks": 83,
       "size_bytes": 10166,
-      "sha256": "d76daf2e64c0dcbdadc56356bbb117760eec5e6ecb87e468f6e1f4b6cfaa64ee"
+      "sha256": "c061d83d4031c5210165f225f1d12d0f19f13c1245d81cee3ef69e8e962d8007"
     },
     {
       "id": "lib_peshvoi_millat",
@@ -3155,7 +3155,7 @@
       ],
       "chunks": 29,
       "size_bytes": 3604,
-      "sha256": "dd127b8324680f692a4caf46ca15939132b67dd749ccec66e67ac498d82f2917"
+      "sha256": "bc0e44a1dac7498609eb509a0f320f481bf06cafda5a23691a5567aa4e10cd32"
     },
     {
       "id": "lib_ravondarmon_va_mushovira",
@@ -3174,7 +3174,7 @@
       ],
       "chunks": 6,
       "size_bytes": 1146,
-      "sha256": "689b4caaa621328383ce7eca45774432c7a78de5c35168508546fe29998077ff"
+      "sha256": "5b405a9a8425a60de749cb5a258a6aaa74592e690fe712c9d0628953f352653c"
     },
     {
       "id": "lib_ravonshinosii_ijtimoi",
@@ -3189,7 +3189,7 @@
       ],
       "chunks": 2,
       "size_bytes": 591,
-      "sha256": "4bc186e4f8c5a26a728f42c5ae8a99249b5b1947d26b5968e8081f48b3f910fb"
+      "sha256": "aa8c665b73fabb30335340980625b91bdc355e733ff280e402d96e5468961d7d"
     },
     {
       "id": "lib_ravonshinosii_k_dakon",
@@ -3231,7 +3231,7 @@
       ],
       "chunks": 29,
       "size_bytes": 4660,
-      "sha256": "5ee1428871d95877d63bff2f54a213ef1ea82016d5358b5b45cab8a1af10c77b"
+      "sha256": "13fdaf3489146e487abe68117136b3ee6e8c6b65ed321a06c502a3b5f8cd0a70"
     },
     {
       "id": "lib_ravonshinosii_khonavodagi",
@@ -3251,7 +3251,7 @@
       ],
       "chunks": 7,
       "size_bytes": 1257,
-      "sha256": "912334a982b8ede2245de72594a1ff5f88ae2a1b1db2c1b843a9ea74b6bd3c7f"
+      "sha256": "180380c62e6d15ad8efd8bc2f93550fdfb1132efeb57e9d47abea2f4bd316810"
     },
     {
       "id": "lib_ravonshinosii_klassik",
@@ -3267,7 +3267,7 @@
       ],
       "chunks": 3,
       "size_bytes": 690,
-      "sha256": "cafd66f73c49a956f423143f2a36c40a9cebdfdf9e99f0dc6cf0783e8ac460e2"
+      "sha256": "6c269f991dab40ee3fc017389589c9c887b4b087237a370db780523afefffa27"
     },
     {
       "id": "lib_ravonshinosii_umumi",
@@ -3339,7 +3339,7 @@
       ],
       "chunks": 229,
       "size_bytes": 27516,
-      "sha256": "09e6eb5fb41285fe331ee7f8ef6589bef50290d5ac599c920d5aa820a6b8695b"
+      "sha256": "d593950de7812e18806ec0c3f194aced3332d90ec584231b26962708014e4289"
     },
     {
       "id": "lib_riyozi",
@@ -3411,7 +3411,7 @@
       ],
       "chunks": 70,
       "size_bytes": 8676,
-      "sha256": "b68665b8b856d14ac96f31d591f74b524eb968f0d83f93079585da34edecd805"
+      "sha256": "b2aa1a15180fc6fece3e8e374b0c4a577d0f62ea5ba18031931a0e566351b39f"
     },
     {
       "id": "lib_rushdi_shakhsiyat",
@@ -3473,7 +3473,7 @@
       ],
       "chunks": 49,
       "size_bytes": 7713,
-      "sha256": "ce894f7f949073b78dfa1ad0fdda9fde4ae69e184e36b2bc13d931aa660fccfc"
+      "sha256": "9fde2773acd336c8ede61cd366b8d4c5c36d507e7ecbc90900d6c084a39e9f6e"
     },
     {
       "id": "lib_sanati_oroishi",
@@ -3491,7 +3491,7 @@
       ],
       "chunks": 5,
       "size_bytes": 845,
-      "sha256": "0a1833ac63a7e9ad0180dd86c16d4d9c320e6b37a44ce362ff73e490031bb8bb"
+      "sha256": "cae027cf082ef056375ec73ef811eb4a2b1f737e54c54faf2cc0a0d9c592b730"
     },
     {
       "id": "lib_sargarmi",
@@ -3563,7 +3563,7 @@
       ],
       "chunks": 172,
       "size_bytes": 20954,
-      "sha256": "0235cedee5952b2139f72e2f8df7412542b593df9b6424f3400e6f7164f86cb0"
+      "sha256": "5f66f0fc8a80cd9d2d6d404129e40b04be09431fb4324aca169c19db1027a54f"
     },
     {
       "id": "lib_sarmoyaguzori",
@@ -3578,7 +3578,7 @@
       ],
       "chunks": 2,
       "size_bytes": 539,
-      "sha256": "9b7fb2839dc54c31f0ab3d05bc72b77cb91a845adc20693d0686e03b474f5e54"
+      "sha256": "2190c4ccea0764ddeea782dd360a316f04b8c0578d1f21f2e2dff1c1c4c4e7ef"
     },
     {
       "id": "lib_satsiologiya",
@@ -3598,7 +3598,7 @@
       ],
       "chunks": 7,
       "size_bytes": 1148,
-      "sha256": "efb0d55d9d6e761bbd5400c1f558a07581dd0b43a3236f505bf1914a5971c787"
+      "sha256": "95ac4cb984ea78099ff1b3e63371adfadb6070d3edb6cb5f1a284989524365dc"
     },
     {
       "id": "lib_sherho",
@@ -3652,7 +3652,7 @@
       ],
       "chunks": 41,
       "size_bytes": 3751,
-      "sha256": "6f21a55ad1b0ada1cc2c2321b38ab02e2e932d989b335597f09152b96c6b2ed0"
+      "sha256": "76f5ba6bcd523e3aae5649a31998a11f2854e78e7f0bc50e90f061836cf6e247"
     },
     {
       "id": "lib_siyosat_siyosatshinosi",
@@ -3724,7 +3724,7 @@
       ],
       "chunks": 369,
       "size_bytes": 34458,
-      "sha256": "2209ad8506463cfdf706dc9a069a2a285a91b9c09474eae50c7c3872a28c74d7"
+      "sha256": "ac106550ecd52f8063a03429a3fb5f9a553fed773b91290f1477f1a3708c3343"
     },
     {
       "id": "lib_tabiat_va_hayvonot",
@@ -3755,7 +3755,7 @@
       ],
       "chunks": 18,
       "size_bytes": 2442,
-      "sha256": "f263f5969725ddd6d0a27006aaa323d696c2529dc917bd14e227ab99df51c3ea"
+      "sha256": "ce43882d055b86ec970b8c0af34e3925423a6c9d40f4847b6922b2e7129e08f2"
     },
     {
       "id": "lib_tarbiyai_k_dakon",
@@ -3827,7 +3827,7 @@
       ],
       "chunks": 73,
       "size_bytes": 9463,
-      "sha256": "36d5f132fe93c09bac9ed025dab11c4c2338a1ec80e2e14c7fef1443ab3c9390"
+      "sha256": "daa8d1ec653d74a22ea532a9f37b4f05ba65bdac84f4155fe44b0eb8dd74e4dd"
     },
     {
       "id": "lib_tarikh",
@@ -3852,7 +3852,7 @@
       ],
       "chunks": 12,
       "size_bytes": 1675,
-      "sha256": "5b485b0e99646f63e2554d34cf40ba90f6e33c28d36a9855d4e1b427cb924425"
+      "sha256": "c85656a87207f930278648c0c6ec8b3ed502436221a72460a440e72057c1de4f"
     },
     {
       "id": "lib_tarikh_tarikhi_jahon",
@@ -3867,7 +3867,7 @@
       ],
       "chunks": 1,
       "size_bytes": 471,
-      "sha256": "3de4f60d814b658d08c33bec2fa24efdd207e3e76acf7ebd1e5ea105fd3935bb"
+      "sha256": "7522232287e523087a2d19b94b611650f9d19c769772044359092ee2fff521f6"
     },
     {
       "id": "lib_tib",
@@ -3939,7 +3939,7 @@
       ],
       "chunks": 400,
       "size_bytes": 41723,
-      "sha256": "26b4a949cfb90e4fbc27609bbe75b5e093d76245583ddff3db9e7251942017e4"
+      "sha256": "18e8cdaf8138ada4f7217bc8aa205728a15bf367f16d6433536c3fea3a8c209f"
     },
     {
       "id": "lib_tib_tibbi_ananavi",
@@ -3963,7 +3963,7 @@
       ],
       "chunks": 10,
       "size_bytes": 1675,
-      "sha256": "2472b83a5b18cd93646426449030182df0a0840c0742fa6c054c1c0e7a963c35"
+      "sha256": "f1127b49e345c49e44e46b072cbadeec53937ca9ec350d0ba80d6fd556b31646"
     },
     {
       "id": "lib_tib_tibbi_klassiki",
@@ -3979,7 +3979,7 @@
       ],
       "chunks": 2,
       "size_bytes": 620,
-      "sha256": "4c1b2607421c462e4e3d5a28be75c27b0b006ff1dd2e8f43ca82a54ebcbc9cab"
+      "sha256": "02d51946e092d5d934a5527882637cb0933a510942dd0d67775160b9d3a67795"
     },
     {
       "id": "lib_zabonhoi_khoriji",
@@ -4038,7 +4038,7 @@
       ],
       "chunks": 46,
       "size_bytes": 7052,
-      "sha256": "bf328bc7b26e259a7f2803629e725959aa31650cb0ed303faa12514f1ba77eba"
+      "sha256": "14500919f3c2586e6905f9769dd7aee7dcf81298cda2ea411c934dbdae3b826b"
     },
     {
       "id": "lib_zabonshinosi",
@@ -4110,7 +4110,7 @@
       ],
       "chunks": 67,
       "size_bytes": 6161,
-      "sha256": "50a8281210353950c78cdc72dc9595f98e619ef78c440fc7057e593ce62f32aa"
+      "sha256": "d1ed1ccba4a3b9d9b5bc9e92df938fd56c7581eef4d62cc5a0d810451157ae74"
     },
     {
       "id": "lib_zhurnalistika",
@@ -4124,7 +4124,7 @@
       ],
       "chunks": 1,
       "size_bytes": 559,
-      "sha256": "2dacc43ba1ce7c20c8d7a16357c9cc3c9ac9a0bc4ed05fcf8415efed07ede739"
+      "sha256": "9064e8e3a875084572f7fb7b8ee72077ef9e2beef27385324ac94d16cde88ed0"
     },
     {
       "id": "lib_zindaginoma",
@@ -4138,7 +4138,7 @@
       ],
       "chunks": 1,
       "size_bytes": 423,
-      "sha256": "7c9d6e458ed93fda7b936d9ba5099b9f49ffe69467b21d19f16310b338a5f432"
+      "sha256": "e9753480163dad1504657245fc09e528b2e1f24d30b478036bc37c0953f9a5b7"
     },
     {
       "id": "lib_zindaginoma_yoddosht",
@@ -4158,7 +4158,7 @@
       ],
       "chunks": 6,
       "size_bytes": 1369,
-      "sha256": "3bf86f7c0b7d4137324d52127017cfa91f816c2616905e2ac9c87809b2c7251a"
+      "sha256": "49f78bb240e377a18f998c91ced84ea51d57469feae695401f6568f8e5ca6d74"
     },
     {
       "id": "poet_ayni",
@@ -4178,7 +4178,7 @@
       ],
       "chunks": 40,
       "size_bytes": 6634,
-      "sha256": "ef85b07d0a8dbc552fbaa1e3da0de9a06ecf6c0c03126859c5fd9602df3e7ec3"
+      "sha256": "4f26db14c953dfc76d26c7761237547fba01eb8108c98b49e03a20beb9018e99"
     },
     {
       "id": "poet_bedil",
@@ -4195,7 +4195,7 @@
       ],
       "chunks": 7,
       "size_bytes": 1370,
-      "sha256": "59d65099fd301c9e71254283adcd1f9394bf7dc28ce62ab19bc0d584702d1f42"
+      "sha256": "6475bd9844698e306626e95b534fac86a1428972da8b4f9fa3a1a1eb4dda46b6"
     },
     {
       "id": "poet_bozor_sobir",
@@ -4214,7 +4214,7 @@
       ],
       "chunks": 8,
       "size_bytes": 1701,
-      "sha256": "e80f07917d8d2fd15ef92e5897a16cb8fec6be34db0ea56ba10211557ff006e0"
+      "sha256": "05bd61985716b787b7d9d29dc82d98f951049d397b408da62ba4a558790d874b"
     },
     {
       "id": "poet_donish",
@@ -4231,7 +4231,7 @@
       ],
       "chunks": 4,
       "size_bytes": 900,
-      "sha256": "844a8d8026d02624f39a382e067fa3b11e405fd1f6b838901403177d5d7e8382"
+      "sha256": "278ea92b86fc1934561a5882240d7ac1952aebb0b26027fb4a205523143240d7"
     },
     {
       "id": "poet_farzona",
@@ -4250,7 +4250,7 @@
       ],
       "chunks": 4,
       "size_bytes": 967,
-      "sha256": "a29749dd88f51cbbcae67d9345ad62df1dfe432e9080407694359b696105452d"
+      "sha256": "9ac200d8465e5a18b94028983b9da506620700224c0df7d6921fbb088e49e1f9"
     },
     {
       "id": "poet_firdavsi",
@@ -4269,7 +4269,7 @@
       ],
       "chunks": 26,
       "size_bytes": 2106,
-      "sha256": "38541c92aaf99eb4bfb589691285bfeeb33b8250745f3fdfaea0abe5403006cb"
+      "sha256": "94522ca7f56cbf4cf7c1c405df94e1a7721d618bd4ea0c07b86f343d81962709"
     },
     {
       "id": "poet_gafurov",
@@ -4286,7 +4286,7 @@
       ],
       "chunks": 11,
       "size_bytes": 2135,
-      "sha256": "0f83ec5474cd37b14f30dde6653fea81a19f63886d66f1ba557c39ad9a942f94"
+      "sha256": "9e45309ba88ae2a2bc0da34fb1b6761995a7fb0b4825fc57e941038e948e617a"
     },
     {
       "id": "poet_gulrukhsor",
@@ -4303,7 +4303,7 @@
       ],
       "chunks": 9,
       "size_bytes": 1736,
-      "sha256": "66f187780fded336b3c82e3fdd77f0e8204c921111defab50f48097be23776c3"
+      "sha256": "9682dbfeb73ed318700efb10cdea527be0072c7fe2a5265d80f404205c1eeae1"
     },
     {
       "id": "poet_hofiz",
@@ -4322,7 +4322,7 @@
       ],
       "chunks": 10,
       "size_bytes": 1701,
-      "sha256": "fd43aeed6531e7a91c64af07909c868742395ce3be4ca961a98dbfa602b3fe6c"
+      "sha256": "6c2d84e11930c39335b8ee8132b43b416fc848b4b5f06a7e09d2985f843b31fe"
     },
     {
       "id": "poet_jomi",
@@ -4340,7 +4340,7 @@
       ],
       "chunks": 13,
       "size_bytes": 2187,
-      "sha256": "0a5293a17b30288242dac741afdca641d416b135ec3538ef829eacaae7cfdea2"
+      "sha256": "3e71b6ca2963d8280c0c3e2fa81cd53b9245e61626a3c2e3d1e968ad6bed45a3"
     },
     {
       "id": "poet_kamol",
@@ -4357,7 +4357,7 @@
       ],
       "chunks": 5,
       "size_bytes": 1070,
-      "sha256": "7dcfb6bc7eaaac4adb9ae21ce5a259122866f026944efeefbb594d19d7f46263"
+      "sha256": "76fe5227604ddd5a020c3a2231ae5bcc1cf42a336ad414e5adaab64feb8d27c0"
     },
     {
       "id": "poet_khayyam",
@@ -4377,7 +4377,7 @@
       ],
       "chunks": 9,
       "size_bytes": 1848,
-      "sha256": "71a1e86f85a7ed24c6c7c879a8a418df8415364aee3a9c19ce2ac0eb567d36f4"
+      "sha256": "5c1f8088d74040f1e379443ca643872b751d4b195f8d15820dc25e157d09d671"
     },
     {
       "id": "poet_lohuti",
@@ -4394,7 +4394,7 @@
       ],
       "chunks": 2,
       "size_bytes": 684,
-      "sha256": "e7b5f28747ac4487f109913994e880cc1faa475757eb2b435e0ae59fc2e8ff5d"
+      "sha256": "1908cd95c59730b80f62d08e96ca96a7d669b2f573bc863b46bfdda61c9ca123"
     },
     {
       "id": "poet_loiq",
@@ -4412,7 +4412,7 @@
       ],
       "chunks": 13,
       "size_bytes": 2021,
-      "sha256": "9b58a8ea0ab148845ba349cabd078b361214d87ca2f7c9775b280ee9554c8474"
+      "sha256": "effe9a163d7222edb3b19ed473849d8d256e763dd94765a25930e9a7a241c976"
     },
     {
       "id": "poet_mavlavii_rumi",
@@ -4430,7 +4430,7 @@
       ],
       "chunks": 15,
       "size_bytes": 3330,
-      "sha256": "e7ecbafd6fa896b7b8058b223f4296d34c1fd8f8e3bc3480d32ee6e565f399fc"
+      "sha256": "a814e5af5addc35f1ffa15d849556b75b678583d384263106b976874bf02b437"
     },
     {
       "id": "poet_nosiri_khusrav",
@@ -4448,7 +4448,7 @@
       ],
       "chunks": 14,
       "size_bytes": 2483,
-      "sha256": "72519b017b31208613840246804e0e1beebc25afd07df9891235f43b776c5357"
+      "sha256": "7a46fff58caafb7604201cae483a4a454470479701c237a6293ca90ab8d9526c"
     },
     {
       "id": "poet_rudaki",
@@ -4467,7 +4467,7 @@
       ],
       "chunks": 18,
       "size_bytes": 4167,
-      "sha256": "6740a3d8e94b0e8c3602639ab451c12a4b8e19850fe5668d10fbf373cbc32bca"
+      "sha256": "78762dce7a43a5ba232ae7ad3c2f074633ac060c01f666c3fe283d3e59cfd190"
     },
     {
       "id": "poet_saadi",
@@ -4486,7 +4486,7 @@
       ],
       "chunks": 20,
       "size_bytes": 4424,
-      "sha256": "93e151a29c64b83526a7e892b975322aa238d64d4620c5b8ea5a25ced3dbf37a"
+      "sha256": "e9adf60a62fcc295b5cbc6fb30ef6fc9041e78489489ea682f6486e8eceeab40"
     },
     {
       "id": "poet_sayido",
@@ -4503,7 +4503,7 @@
       ],
       "chunks": 4,
       "size_bytes": 1008,
-      "sha256": "941d106b9024becc0234785e9af00ada0657151a7ee0bbed94f26ae6ae9579c4"
+      "sha256": "eae6a168c6a3311fc9d421cf87fc93f7c576d12b6320e2fac0e83a351d0c0f9c"
     },
     {
       "id": "poet_sino",
@@ -4523,7 +4523,7 @@
       ],
       "chunks": 11,
       "size_bytes": 2207,
-      "sha256": "09cc3a7b04631af16d741518e417fd1d82936ea8ea6aff9d6f645d3a5fba6a97"
+      "sha256": "a67345baeb5dff7ce949960821d36d30bac31147a452891f0bc72ca8fa28e175"
     },
     {
       "id": "poet_tursunzoda",
@@ -4542,7 +4542,7 @@
       ],
       "chunks": 9,
       "size_bytes": 2656,
-      "sha256": "b762451d0fd94d117e8a7ffedd759cc89812d8f250e4d627329ae4307a0cd27b"
+      "sha256": "2251cafdd8430e56dc4018aa024b11a31de96b56e2f42aa0e6eea3f0cd5709f6"
     },
     {
       "id": "poet_zebunniso",
@@ -4559,7 +4559,7 @@
       ],
       "chunks": 3,
       "size_bytes": 762,
-      "sha256": "477168ed476f82df5106aea37f7b8d7bb2afeae81a6cabb168e01130ac732479"
+      "sha256": "3504138f9d02ad5589f3775c1003ade82050217f6f4f65e011aa1cd59794d474"
     },
     {
       "id": "president_calls",
@@ -4575,7 +4575,7 @@
       ],
       "chunks": 9,
       "size_bytes": 1578,
-      "sha256": "0e41c509b60030d48fdf22c22de0d27e26425fb44cbb20f8652b65c10134a11f"
+      "sha256": "812929d4086fb03c223207f33187ee5c2944247df2a2aee62a3a65bf3272d4cb"
     },
     {
       "id": "president_documents",
@@ -4591,7 +4591,7 @@
       ],
       "chunks": 12,
       "size_bytes": 2626,
-      "sha256": "df96a1831457b6cc92c63ee92cb6221af70ce1e5cb082f70713ebbae3d599445"
+      "sha256": "516f4737c0b08a87b39be51e79617c63168a15ef960c81774f7559d635d53c17"
     },
     {
       "id": "president_meetings",
@@ -4607,7 +4607,7 @@
       ],
       "chunks": 12,
       "size_bytes": 2225,
-      "sha256": "6d4ed8331ff60557bf8234ac935899c90460bfe18f49ec992f2f4966685ef497"
+      "sha256": "df185476629296fd4eded39110c57e59d41e3286920511270a0cdbbf627e2388"
     },
     {
       "id": "president_missives",
@@ -4623,7 +4623,7 @@
       ],
       "chunks": 10,
       "size_bytes": 1301,
-      "sha256": "f65d71f3ef43e0349de44fa1d2867f29190ea6a9be1a41126fd3c215a19ca6ce"
+      "sha256": "8ae1e5edff713d4dcd54479333015b61fb6f11a38a63862e81991e786cd653af"
     },
     {
       "id": "president_news",
@@ -4639,7 +4639,7 @@
       ],
       "chunks": 12,
       "size_bytes": 2102,
-      "sha256": "54eb3bc091feaa6159449efb4ce671fc122f90b762a3a260e28681bf16f1769e"
+      "sha256": "2b4bc7dbad55541b540c0ef5f763372883f9d112d40e6bd50df182edabadef51"
     },
     {
       "id": "president_speeches",
@@ -4655,7 +4655,7 @@
       ],
       "chunks": 12,
       "size_bytes": 1916,
-      "sha256": "6784cf80221839b9f211eaaeb04fa35cf212645cd8aeed7ee340c08f2313f79e"
+      "sha256": "5cc3a4590fba13a37c97fd6cb1bac33a238cac5acf7555f40ca11c5ffc16a287"
     },
     {
       "id": "president_telegrams",
@@ -4671,7 +4671,7 @@
       ],
       "chunks": 11,
       "size_bytes": 2089,
-      "sha256": "c03da70d0e7fcbbeb0fb9d1dd4d8ab30a40f0877aaff92ae021d301a2cc2a8cd"
+      "sha256": "38cdf73fd8e1fd35437cf934935e57ec542a4c710c6e6309be5a37f831be15d8"
     },
     {
       "id": "president_trips",
@@ -4687,7 +4687,7 @@
       ],
       "chunks": 12,
       "size_bytes": 2078,
-      "sha256": "562874dc4f7d1208e1af15026612765902d3789d2eaafeb1c0e6ed2fae30f8a7"
+      "sha256": "c955c19a3b284231ae4996381a4c82fb391cbc3b08569c6317072d63e2e5a62e"
     },
     {
       "id": "shero_ishq",
@@ -4707,7 +4707,7 @@
       ],
       "chunks": 30,
       "size_bytes": 16858,
-      "sha256": "8334f42a2469b93662c24cae4899f7298d398d07150bb301bd7cea59df5c4681"
+      "sha256": "5de79468e9ddddfe5400985e6305fe4839daaa8d5826090831df5eba1e7300f3"
     },
     {
       "id": "shero_modar",
@@ -4727,7 +4727,7 @@
       ],
       "chunks": 34,
       "size_bytes": 19007,
-      "sha256": "02d08713bbc470b28aedc96497753f331ab5d1d4d6b3e6eb4daeb09cbb5cf9e9"
+      "sha256": "e3190bee7453aea6577c887e00076f61bb30c433bb092b367b9020a2eae184aa"
     },
     {
       "id": "shero_navruz_bahor",
@@ -4746,7 +4746,7 @@
       ],
       "chunks": 6,
       "size_bytes": 4811,
-      "sha256": "12a2ca481548d27e9be554e13d563d7008fa8b1eef46655b9cfe5fa064a65126"
+      "sha256": "0405eea4af7e2a93b092670280e3aa60c56aed70352ae1ba4ba2824db4c66025"
     },
     {
       "id": "shero_pandu_akhloq",
@@ -4768,7 +4768,7 @@
       ],
       "chunks": 10,
       "size_bytes": 6671,
-      "sha256": "1d0a06361469e8806790c18274c5d6f5fb2225afb3efaf97e3e10bd41dc97610"
+      "sha256": "a1abdb5599cfd7f0424f2f13d9a0a734d230e1c1fd71ca543c352c0269bb043e"
     },
     {
       "id": "shero_vatan_tojikiston",
@@ -4789,7 +4789,7 @@
       ],
       "chunks": 34,
       "size_bytes": 19037,
-      "sha256": "fb85dd8b5e494c3611fd3a1c1ba820b1991cb6b02b1d9615f0ce8db6013435a0"
+      "sha256": "db79e4d82265314800f0e288395297462be9a9e3b52c6039cd035ce9118506f2"
     }
   ]
 }
