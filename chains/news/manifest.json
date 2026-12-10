@@ -1,25 +1,16 @@
 {
   "format": "aliya-news-chain-v1",
-  "latest_seq": 87,
-  "updated_at": "2026-12-09 18:37",
+  "latest_seq": 88,
+  "updated_at": "2026-12-10 09:34",
   "recent_links": [
     {
-      "seq": 86,
-      "prev_seq": 85,
-      "day": "2026-12-09",
-      "dushanbe_time": "2026-12-09 06:40",
-      "file": "2026-12-09/link_000086.json.gz",
-      "count": 26,
-      "size_bytes": 7707
-    },
-    {
-      "seq": 87,
-      "prev_seq": 86,
-      "day": "2026-12-09",
-      "dushanbe_time": "2026-12-09 18:37",
-      "file": "2026-12-09/link_000087.json.gz",
-      "count": 81,
-      "size_bytes": 27017
+      "seq": 88,
+      "prev_seq": 87,
+      "day": "2026-12-10",
+      "dushanbe_time": "2026-12-10 09:34",
+      "file": "2026-12-10/link_000088.json.gz",
+      "count": 47,
+      "size_bytes": 14938
     }
   ],
   "daily_rollups": [
@@ -190,6 +181,12 @@
       "file": "daily/day_2026-12-08.json.gz",
       "count": 134,
       "size_bytes": 42045
+    },
+    {
+      "day": "2026-12-09",
+      "file": "daily/day_2026-12-09.json.gz",
+      "count": 107,
+      "size_bytes": 34058
     }
   ],
   "seen_uids": [
@@ -4190,6 +4187,53 @@
     "d58ab0578c9c4a1e",
     "dd9d16a23d9b0887",
     "1012f9c4d12e35b2",
-    "58d362d7b48544ef"
+    "58d362d7b48544ef",
+    "2abe8cb17670857d",
+    "c67e9c828c5ac392",
+    "d13063db72a74ea7",
+    "08c9b6e246aa8b7a",
+    "c341e032b7efadd5",
+    "00335c106c7d327f",
+    "43a0dbf8ec17488f",
+    "a78d81bb0c269c99",
+    "61dfc39d61437237",
+    "5f3309a198b691d3",
+    "586266bfdb33e266",
+    "9c95a9a07da1d36c",
+    "4133a28c5bcb6cc4",
+    "65b79a49569cf12b",
+    "d9da2b9efa89a8ef",
+    "ee377c27dbc97f31",
+    "8d596931d0d55e22",
+    "521dbac59c5f5075",
+    "7434ab5f69fa799f",
+    "034b974cce9c4751",
+    "e99500ad939923c1",
+    "0892a016b1a0cd62",
+    "bdc406ebc06e750b",
+    "a5e1161224696349",
+    "340b00b80660f9b0",
+    "521d18756b10e40c",
+    "16e46198115bb88f",
+    "1570c53bb4c4fd11",
+    "8742d8053dbf51a2",
+    "38e6be4157923e65",
+    "fc1ad937c32e3bfb",
+    "3ef5d961ee603856",
+    "e6a83f57df6c91b2",
+    "6172a57a21e4cb0b",
+    "a3e76c5c91c19122",
+    "174e76bd5975728a",
+    "1fb6dabbffc27bac",
+    "6a3aed83c8689699",
+    "e9f0b744a3ca95c3",
+    "33bf8362b631ee95",
+    "270d4f6581fc31dc",
+    "bceacc4cd1cb2d6a",
+    "468251c50f88c426",
+    "e828eaaa3ac7245c",
+    "1cff45b3a358e5d0",
+    "d387ebbbe9fbe504",
+    "c68f0546d05263a2"
   ]
 }
