@@ -1,34 +1,19 @@
 {
   "format": "aliya-news-chain-v1",
-  "latest_seq": 92,
-  "updated_at": "2026-12-12 23:40",
+  "latest_seq": 93,
+  "updated_at": "2026-12-13 12:43",
   "recent_links": [
     {
-      "seq": 91,
-      "prev_seq": 90,
-      "day": "2026-12-12",
-      "dushanbe_time": "2026-12-12 08:21",
-      "file": "2026-12-12/link_000091.json.gz",
-      "count": 67,
-      "size_bytes": 22065
-    },
-    {
-      "seq": 92,
-      "prev_seq": 91,
-      "day": "2026-12-12",
-      "dushanbe_time": "2026-12-12 23:40",
-      "file": "2026-12-12/link_000092.json.gz",
-      "count": 65,
-      "size_bytes": 21269
+      "seq": 93,
+      "prev_seq": 92,
+      "day": "2026-12-13",
+      "dushanbe_time": "2026-12-13 12:43",
+      "file": "2026-12-13/link_000093.json.gz",
+      "count": 30,
+      "size_bytes": 8990
     }
   ],
   "daily_rollups": [
-    {
-      "day": "2026-11-12",
-      "file": "daily/day_2026-11-12.json.gz",
-      "count": 183,
-      "size_bytes": 56230
-    },
     {
       "day": "2026-11-13",
       "file": "daily/day_2026-11-13.json.gz",
@@ -202,6 +187,12 @@
       "file": "daily/day_2026-12-11.json.gz",
       "count": 153,
       "size_bytes": 48415
+    },
+    {
+      "day": "2026-12-12",
+      "file": "daily/day_2026-12-12.json.gz",
+      "count": 132,
+      "size_bytes": 42495
     }
   ],
   "seen_uids": [
@@ -4534,6 +4525,36 @@
     "cf955b8af3418526",
     "0e31d11ae9f8c916",
     "159ddfb941731bda",
-    "2bf3916aa0695deb"
+    "2bf3916aa0695deb",
+    "5dc1e9c72449f50a",
+    "7a1c9db58abda7e3",
+    "10a0377964ef1442",
+    "66c439b584c3c30a",
+    "aa26e8e4d416bbd2",
+    "29b3ce482039d0c8",
+    "3cbeb5fe41d60296",
+    "5ebe6eb20f26fab9",
+    "13096cfe69e0c2f3",
+    "7dc3fb374a277ad1",
+    "4bb45142fdf34864",
+    "5b7f42d30d497842",
+    "bb53347d2969fc92",
+    "92475260da2e7fa3",
+    "a619ceceb65fd2c6",
+    "66e576c39cbcf1a7",
+    "f21f31cdb72f7718",
+    "e0d9a97de0f5dc8b",
+    "b52e6b4d55c91222",
+    "2330bf00f5dd35e8",
+    "0e91013dec67527d",
+    "fc995e51022216dc",
+    "6987bd28346ccc91",
+    "9c6801c753ed29d4",
+    "f2e6af9bd3c4f5cc",
+    "a7a0ddf0dc865a26",
+    "7d90e7011441426a",
+    "0d764412267ede29",
+    "336623a2dcb45cdb",
+    "0f5366fdb9aed900"
   ]
 }
