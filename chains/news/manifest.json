@@ -1,25 +1,19 @@
 {
   "format": "aliya-news-chain-v1",
-  "latest_seq": 93,
-  "updated_at": "2026-12-13 12:43",
+  "latest_seq": 94,
+  "updated_at": "2026-12-14 04:09",
   "recent_links": [
     {
-      "seq": 93,
-      "prev_seq": 92,
-      "day": "2026-12-13",
-      "dushanbe_time": "2026-12-13 12:43",
-      "file": "2026-12-13/link_000093.json.gz",
-      "count": 30,
-      "size_bytes": 8990
+      "seq": 94,
+      "prev_seq": 93,
+      "day": "2026-12-14",
+      "dushanbe_time": "2026-12-14 04:09",
+      "file": "2026-12-14/link_000094.json.gz",
+      "count": 42,
+      "size_bytes": 13433
     }
   ],
   "daily_rollups": [
-    {
-      "day": "2026-11-13",
-      "file": "daily/day_2026-11-13.json.gz",
-      "count": 117,
-      "size_bytes": 34990
-    },
     {
       "day": "2026-11-14",
       "file": "daily/day_2026-11-14.json.gz",
@@ -193,6 +187,12 @@
       "file": "daily/day_2026-12-12.json.gz",
       "count": 132,
       "size_bytes": 42495
+    },
+    {
+      "day": "2026-12-13",
+      "file": "daily/day_2026-12-13.json.gz",
+      "count": 30,
+      "size_bytes": 8959
     }
   ],
   "seen_uids": [
@@ -4555,6 +4555,48 @@
     "7d90e7011441426a",
     "0d764412267ede29",
     "336623a2dcb45cdb",
-    "0f5366fdb9aed900"
+    "0f5366fdb9aed900",
+    "5b1c8f40121d46ae",
+    "7f4c4367573c1634",
+    "a3596b077b2d8150",
+    "ea5524cbaa87e79a",
+    "6d030feee9aa66fb",
+    "0c3f1b0639df86ac",
+    "314bb6ffbe11f9b5",
+    "46f8ecee421f131c",
+    "dfee6e061242c71f",
+    "81742c5e495f3779",
+    "ce6d5c551e9b8cec",
+    "1012ef29e4566eb1",
+    "0c44f806ad1e94a2",
+    "fd0c3f8acd7c66c3",
+    "cf95d7944044b00d",
+    "67b67dd143d3d5f3",
+    "21fd4302dc40a559",
+    "aea7591ad255b175",
+    "668f557befd415d8",
+    "17dee558e192cba5",
+    "fa6405ce19c04d86",
+    "aaccf9764edd48a9",
+    "0c831252f1240899",
+    "bc7cde0a63730822",
+    "4519773d3ca15fdc",
+    "5773255b8e4fb872",
+    "75d80a390da43e0e",
+    "917d08f6ced57429",
+    "da9c6b084e342163",
+    "2ce7ca27743d84c6",
+    "ded750701f84bdfd",
+    "2fa0e5500139e5e6",
+    "13114fe7b7c42f06",
+    "902da5cc7e6139a1",
+    "e47c8b80829f14de",
+    "1dafaf5d87fd273b",
+    "111e527be2f7ce38",
+    "ce0eb76554bdd606",
+    "177ce15323c887fb",
+    "f2df77a41b324035",
+    "955f1ed2dfd9419e",
+    "18733ab777bfc801"
   ]
 }
