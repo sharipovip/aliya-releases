@@ -1,70 +1,19 @@
 {
   "format": "aliya-news-chain-v1",
-  "latest_seq": 113,
-  "updated_at": "2026-12-19 22:54",
+  "latest_seq": 114,
+  "updated_at": "2026-12-20 01:41",
   "recent_links": [
     {
-      "seq": 108,
-      "prev_seq": 107,
-      "day": "2026-12-19",
-      "dushanbe_time": "2026-12-19 00:54",
-      "file": "2026-12-19/link_000108.json.gz",
-      "count": 23,
-      "size_bytes": 6682
-    },
-    {
-      "seq": 109,
-      "prev_seq": 108,
-      "day": "2026-12-19",
-      "dushanbe_time": "2026-12-19 04:14",
-      "file": "2026-12-19/link_000109.json.gz",
-      "count": 18,
-      "size_bytes": 4136
-    },
-    {
-      "seq": 110,
-      "prev_seq": 109,
-      "day": "2026-12-19",
-      "dushanbe_time": "2026-12-19 07:10",
-      "file": "2026-12-19/link_000110.json.gz",
+      "seq": 114,
+      "prev_seq": 113,
+      "day": "2026-12-20",
+      "dushanbe_time": "2026-12-20 01:41",
+      "file": "2026-12-20/link_000114.json.gz",
       "count": 17,
-      "size_bytes": 3244
-    },
-    {
-      "seq": 111,
-      "prev_seq": 110,
-      "day": "2026-12-19",
-      "dushanbe_time": "2026-12-19 12:49",
-      "file": "2026-12-19/link_000111.json.gz",
-      "count": 59,
-      "size_bytes": 19480
-    },
-    {
-      "seq": 112,
-      "prev_seq": 111,
-      "day": "2026-12-19",
-      "dushanbe_time": "2026-12-19 18:42",
-      "file": "2026-12-19/link_000112.json.gz",
-      "count": 53,
-      "size_bytes": 16606
-    },
-    {
-      "seq": 113,
-      "prev_seq": 112,
-      "day": "2026-12-19",
-      "dushanbe_time": "2026-12-19 22:54",
-      "file": "2026-12-19/link_000113.json.gz",
-      "count": 18,
-      "size_bytes": 4397
+      "size_bytes": 4524
     }
   ],
   "daily_rollups": [
-    {
-      "day": "2026-11-19",
-      "file": "daily/day_2026-11-19.json.gz",
-      "count": 130,
-      "size_bytes": 38783
-    },
     {
       "day": "2026-11-20",
       "file": "daily/day_2026-11-20.json.gz",
@@ -238,26 +187,15 @@
       "file": "daily/day_2026-12-18.json.gz",
       "count": 189,
       "size_bytes": 55658
+    },
+    {
+      "day": "2026-12-19",
+      "file": "daily/day_2026-12-19.json.gz",
+      "count": 188,
+      "size_bytes": 51317
     }
   ],
   "seen_uids": [
-    "8fef4ad9fb6b9ef1",
-    "4580b37545dfc33b",
-    "9ff0f2270d183403",
-    "98a2be3aa9211547",
-    "6d2c0f7811be3228",
-    "c7837e878d09ca0c",
-    "ac0872c5d1ae4598",
-    "e0fa432029552e10",
-    "93f7c1e5a5c64888",
-    "bdd366aff87930f8",
-    "434f9853f67939e7",
-    "10210c13f03b75bf",
-    "8f49a99c1302cecf",
-    "d98ab3f9bbba5d99",
-    "cdb3b7aa5058ddcd",
-    "5379254f6ec265fa",
-    "4f846f067b04ccea",
     "25790303e98e2d39",
     "4dcfbe91e08b3239",
     "ed9059f9f773758b",
@@ -4740,6 +4678,23 @@
     "832bc256de8e08c9",
     "31777657afe6a7b8",
     "ccc732c5e833a736",
-    "ac007ce4f868a53f"
+    "ac007ce4f868a53f",
+    "df3f97d27845288a",
+    "2eedde0da95b012b",
+    "00051229b5c91094",
+    "0f3a737abc5964d1",
+    "23699db01e285021",
+    "a4516e034825b113",
+    "f3171bc4efaba8d5",
+    "f378a6a04fdd1877",
+    "b6e20836ea58708d",
+    "558589b29ed28629",
+    "33408eea1fe279c2",
+    "c7680c0aec8b03e1",
+    "eb62f5d6d57ee9fd",
+    "f8274f7dcb40a7db",
+    "1c1b88b52161dead",
+    "8cf35521ef458880",
+    "fd8074f7f53d485f"
   ]
 }
