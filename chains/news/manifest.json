@@ -1,7 +1,7 @@
 {
   "format": "aliya-news-chain-v1",
-  "latest_seq": 112,
-  "updated_at": "2026-12-19 18:42",
+  "latest_seq": 113,
+  "updated_at": "2026-12-19 22:54",
   "recent_links": [
     {
       "seq": 108,
@@ -47,6 +47,15 @@
       "file": "2026-12-19/link_000112.json.gz",
       "count": 53,
       "size_bytes": 16606
+    },
+    {
+      "seq": 113,
+      "prev_seq": 112,
+      "day": "2026-12-19",
+      "dushanbe_time": "2026-12-19 22:54",
+      "file": "2026-12-19/link_000113.json.gz",
+      "count": 18,
+      "size_bytes": 4397
     }
   ],
   "daily_rollups": [
@@ -232,24 +241,6 @@
     }
   ],
   "seen_uids": [
-    "f411ee630527f768",
-    "0443b1afc38faa89",
-    "c37cf0484e291e3a",
-    "56583a1e75627bec",
-    "88248480627d2f8d",
-    "32dd433d2742ca8b",
-    "b560d4ec061f1f00",
-    "33288a15045e084a",
-    "3322cde964a54540",
-    "7ec6bea8a2266897",
-    "dab2f9a7a84e924f",
-    "2b4614b7e44c647c",
-    "aadc768bc0d6925b",
-    "fd7462348607c163",
-    "d84ec70c1e1b2e11",
-    "ce79e5b6e4056ef4",
-    "e937a0977a5330a4",
-    "c17ddf999e97cfbb",
     "8fef4ad9fb6b9ef1",
     "4580b37545dfc33b",
     "9ff0f2270d183403",
@@ -4731,6 +4722,24 @@
     "069689b3459f9026",
     "f37c5962923cea89",
     "a418def05a963f25",
-    "29e298f5b3c6348b"
+    "29e298f5b3c6348b",
+    "3f16ab6cdd24ca36",
+    "b1953f92a9450b14",
+    "bb0ba8cec6d07db4",
+    "876b1e5ab2eed6aa",
+    "f551df8cfec0df5e",
+    "2c7b1a6e8d3aabcd",
+    "64371cc9e6278eaf",
+    "e31518832d8243d8",
+    "c10412b7cd015b1e",
+    "37d9c2d875d33ad9",
+    "154c624524db1106",
+    "f2e2a0d4447f1763",
+    "de380553c545f7a7",
+    "98ce95ef36705ab9",
+    "832bc256de8e08c9",
+    "31777657afe6a7b8",
+    "ccc732c5e833a736",
+    "ac007ce4f868a53f"
   ]
 }
