@@ -1,52 +1,19 @@
 {
   "format": "aliya-news-chain-v1",
-  "latest_seq": 135,
-  "updated_at": "2026-12-24 20:59",
+  "latest_seq": 136,
+  "updated_at": "2026-12-25 02:06",
   "recent_links": [
     {
-      "seq": 132,
-      "prev_seq": 131,
-      "day": "2026-12-24",
-      "dushanbe_time": "2026-12-24 02:46",
-      "file": "2026-12-24/link_000132.json.gz",
-      "count": 25,
-      "size_bytes": 7389
-    },
-    {
-      "seq": 133,
-      "prev_seq": 132,
-      "day": "2026-12-24",
-      "dushanbe_time": "2026-12-24 07:02",
-      "file": "2026-12-24/link_000133.json.gz",
-      "count": 19,
-      "size_bytes": 4524
-    },
-    {
-      "seq": 134,
-      "prev_seq": 133,
-      "day": "2026-12-24",
-      "dushanbe_time": "2026-12-24 13:45",
-      "file": "2026-12-24/link_000134.json.gz",
-      "count": 69,
-      "size_bytes": 20579
-    },
-    {
-      "seq": 135,
-      "prev_seq": 134,
-      "day": "2026-12-24",
-      "dushanbe_time": "2026-12-24 20:59",
-      "file": "2026-12-24/link_000135.json.gz",
-      "count": 70,
-      "size_bytes": 21854
+      "seq": 136,
+      "prev_seq": 135,
+      "day": "2026-12-25",
+      "dushanbe_time": "2026-12-25 02:06",
+      "file": "2026-12-25/link_000136.json.gz",
+      "count": 22,
+      "size_bytes": 6385
     }
   ],
   "daily_rollups": [
-    {
-      "day": "2026-11-24",
-      "file": "daily/day_2026-11-24.json.gz",
-      "count": 207,
-      "size_bytes": 65541
-    },
     {
       "day": "2026-11-25",
       "file": "daily/day_2026-11-25.json.gz",
@@ -220,31 +187,15 @@
       "file": "daily/day_2026-12-23.json.gz",
       "count": 172,
       "size_bytes": 51523
+    },
+    {
+      "day": "2026-12-24",
+      "file": "daily/day_2026-12-24.json.gz",
+      "count": 183,
+      "size_bytes": 52043
     }
   ],
   "seen_uids": [
-    "3b4211f682bdde08",
-    "01ef2a2e7c1aaad0",
-    "5517b354410182dd",
-    "a01b992c9de57dd0",
-    "4564dba95f878779",
-    "837ec597972a82f7",
-    "9a8b6231b364e795",
-    "30341e6ac96cbe74",
-    "21fa0f1b877997df",
-    "bd225126b3c55c11",
-    "862904c1f32c74c8",
-    "88da0f157142c813",
-    "974ab4c437808fcf",
-    "f9b6ba9f10c47f53",
-    "cc9fc8237d37b8ab",
-    "9777ed32aed3ae83",
-    "ce0ca17496eda405",
-    "5a4b1e4265374e2c",
-    "81d5ae126ee06865",
-    "39616cd06cdf39bd",
-    "b24b084745cd4d83",
-    "7f51f93bad37332c",
     "d6e97a9fdf7affda",
     "dd0efe96ac8979bb",
     "e981146648157e85",
@@ -4722,6 +4673,28 @@
     "ceb154bb1ebcb3f9",
     "a788b23e14a2a537",
     "8f9926601ab03365",
-    "caa5ee572950c28f"
+    "caa5ee572950c28f",
+    "3efd3dae560d9878",
+    "f6c84d0a7f473c94",
+    "01e7726713478f14",
+    "9982b700945c665e",
+    "56f0f5fb9a346c3e",
+    "5f21e099c034ba1d",
+    "d6c6a8b9ea320a4e",
+    "733f3f0933066a4d",
+    "c5115d4e008e042c",
+    "c6719dd2f856ca76",
+    "6fde61fc9de3b38b",
+    "a579d7674289f360",
+    "91c00200161bb873",
+    "d60ffebe70505a5a",
+    "78f4d326e01a9202",
+    "fc008d325dd91a3d",
+    "686ebb77089a931e",
+    "62294cd6f376c7ad",
+    "8377dac527a955ff",
+    "f0ef736ac3a3d035",
+    "0ff93d18ad9edc74",
+    "81c98e6912e3cf8b"
   ]
 }
