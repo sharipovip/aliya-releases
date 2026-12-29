@@ -1,7 +1,7 @@
 {
   "format": "aliya-news-chain-v1",
-  "latest_seq": 153,
-  "updated_at": "2026-12-29 02:08",
+  "latest_seq": 154,
+  "updated_at": "2026-12-29 08:40",
   "recent_links": [
     {
       "seq": 153,
@@ -11,6 +11,15 @@
       "file": "2026-12-29/link_000153.json.gz",
       "count": 68,
       "size_bytes": 21940
+    },
+    {
+      "seq": 154,
+      "prev_seq": 153,
+      "day": "2026-12-29",
+      "dushanbe_time": "2026-12-29 08:40",
+      "file": "2026-12-29/link_000154.json.gz",
+      "count": 25,
+      "size_bytes": 6849
     }
   ],
   "daily_rollups": [
@@ -196,31 +205,6 @@
     }
   ],
   "seen_uids": [
-    "7901f09f28d5ab65",
-    "494ae24ef9117e2d",
-    "a4c7f27bfd9ee4e0",
-    "8d2a119ab896618b",
-    "836c76f3003bf4ec",
-    "b8fc7a8bd16fa9d5",
-    "c53452b6870d1fe1",
-    "88088f32c8e9bdbb",
-    "32d0b042282d2eb9",
-    "8833186ee7398e1e",
-    "c23acfaade10b578",
-    "f8757adfc161af1e",
-    "3df623341e96ea33",
-    "15a67203d918e064",
-    "de6affb881d30a3c",
-    "32b8101dbacadc3d",
-    "5d8f131fb5f497e8",
-    "ecabdbb818795680",
-    "7505d6e670db93d4",
-    "cef04f566121dcd9",
-    "d1226026e3fe25b4",
-    "0896a48ef02e6502",
-    "3e07260106706f11",
-    "68d40ebe4ff1d0ce",
-    "4da0eca3a35731b8",
     "f77f2c3733c4c5d7",
     "bd8d8ae9fe9af702",
     "369e2fcffac45597",
@@ -4695,6 +4679,31 @@
     "14e61c67cda51682",
     "57566b27190e3316",
     "48a399f365222af7",
-    "4c855582ee37db33"
+    "4c855582ee37db33",
+    "1f4817dc8fe3d526",
+    "3063c7f1f8a655f2",
+    "80ebb1e77b3c43bc",
+    "a98aa8073548053d",
+    "990f3fa7fa71c626",
+    "53937c36e6338aac",
+    "e15907e2b1a22329",
+    "f6c2de117f79884c",
+    "8441642cdc87f4f4",
+    "eef356cb04dfb473",
+    "14d539ff32442b56",
+    "8036a7e6798a05c5",
+    "02a02934234036f4",
+    "62d1880a1844391d",
+    "0148a2a1df98469d",
+    "738641d639b6ecd4",
+    "cd90d416495feb69",
+    "f9e3bcff1e2f5a85",
+    "40e84f969ef55ad0",
+    "6cb6e77f50e0abd8",
+    "583eda7679657e2d",
+    "e01cc9b6f2fd6dce",
+    "3db913ddcb6bb5a4",
+    "63d0f38c98f9e2a9",
+    "cdc0b65a3d68d04b"
   ]
 }
