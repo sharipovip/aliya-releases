@@ -1,16 +1,11 @@
 {
   "version": 1,
-  "updated_utc": "2026-12-30T19:23:34Z",
-  "dushanbe_time": "2026-12-31 00:23",
+  "updated_utc": "2026-12-31T00:58:41Z",
+  "dushanbe_time": "2026-12-31 05:58",
   "phone_retention_days": 7,
   "repo_retention_days": 30,
-  "latest_file": "pulse_20261230_19.json.gz",
+  "latest_file": "pulse_20261231_00.json.gz",
   "files_7d": [
-    {
-      "file": "pulse_20261223_21.json.gz",
-      "utc": "2026-12-23T21:00:00Z",
-      "size": 11504
-    },
     {
       "file": "pulse_20261224_02.json.gz",
       "utc": "2026-12-24T02:00:00Z",
@@ -140,6 +135,11 @@
       "file": "pulse_20261230_19.json.gz",
       "utc": "2026-12-30T19:00:00Z",
       "size": 10941
+    },
+    {
+      "file": "pulse_20261231_00.json.gz",
+      "utc": "2026-12-31T00:00:00Z",
+      "size": 11270
     }
   ],
   "total_monthly_files_in_repo": 86
